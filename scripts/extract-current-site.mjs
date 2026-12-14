@@ -40,7 +40,7 @@ function isoDate(display) {
 
 const glossary = assignment('GLOSSARY', '\n  };\n\n  /* ---------------- render glossary page');
 const meta = assignment('POST_META', '\n  ];\n  function sourcesFor');
-const metaById = new Map(meta.map((m) => [m.id, m]));
+const metaById = new Map(meta.map((m, order) => [m.id, { ...m, order }]));
 
 const style = source.match(/<style>([\s\S]*?)<\/style>/)[1].trim();
 fs.writeFileSync(path.join(root, 'assets/site.css'), `${style}\n`);
@@ -80,6 +80,7 @@ for (const match of source.matchAll(articleRe)) {
     sources: m.sources?.length ? m.sources : sourcesText.split(/;\s+/).map((s) => s.replace(/\.$/, '')).filter(Boolean),
     sourcesText,
     factCheck,
+    order: m.order,
   };
   const file = `${front.date}-${front.slug}.html`;
   fs.writeFileSync(

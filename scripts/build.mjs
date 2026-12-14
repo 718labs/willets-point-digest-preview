@@ -16,6 +16,7 @@ const esc = (s = '') => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;
 const url = (p = '/') => `${basePath}${p.startsWith('/') ? p : `/${p}`}`;
 const postUrl = (post) => url(`/posts/${post.slug}/`);
 const words = (html) => html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+const readMins = (post) => Math.max(1, Math.round(words(`${post.body} ${post.sourcesText || ''} ${post.factCheck || ''}`) / 200));
 
 function readPosts() {
   const dir = path.join(root, 'content/posts');
@@ -24,7 +25,7 @@ function readPosts() {
     const match = raw.match(/^<!--\n([\s\S]*?)\n-->\n([\s\S]*)$/);
     if (!match) throw new Error(`Missing JSON front matter in ${file}`);
     return { ...JSON.parse(match[1]), body: match[2].trim(), file };
-  }).sort((a, b) => `${b.date} ${b.time}`.localeCompare(`${a.date} ${a.time}`) || b.id.localeCompare(a.id, undefined, { numeric: true }));
+  }).sort((a, b) => a.order - b.order);
 }
 
 const glossary = JSON.parse(fs.readFileSync(path.join(root, 'data/glossary.json'), 'utf8'));
@@ -79,7 +80,7 @@ function layout({ title, description, canonicalPath, body, usedTerms = [] }) {
       <svg class="diamond-mark" viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="22" width="56" height="56" rx="4" transform="rotate(45 50 50)" fill="none" stroke="#ffffff" stroke-width="4"/><circle cx="50" cy="24" r="5.5" fill="#ffffff"/><circle cx="76" cy="50" r="5.5" fill="#ffffff"/><circle cx="24" cy="50" r="5.5" fill="#ffffff"/><path d="M42 68 L58 68 L54 80 L46 80 Z" fill="#ff5910"/><circle cx="50" cy="50" r="4" fill="#ff5910"/></svg>
       <h1>Willets Point <span class="digest-word">Digest</span></h1>
     </a>
-    <p class="masthead-meta">${esc(newest.displayDate)} <span class="mm-sep">&bull;</span> Flushing, Queens</p>
+    <p class="masthead-meta">${new Date(`${newest.date}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} <span class="mm-sep">&bull;</span> Flushing, Queens</p>
   </div></div>
   <nav class="nav" aria-label="Blog sections"><div class="nav-inner">
     <a href="${url('/')}">Latest</a>
@@ -130,7 +131,7 @@ function card(post) {
     <span class="sc-kicker">${esc(categories[post.category].label)} · ${esc(post.beat)}</span>
     <span class="sc-title">${esc(post.title)}</span>
     <span class="sc-excerpt">${esc(post.excerpt)}</span>
-    <span class="sc-meta">${esc(post.displayDate)} · ${Math.max(1, Math.round(words(post.body) / 200))} min read</span>
+    <span class="sc-meta">${esc(post.displayDate)} · ${readMins(post)} min read</span>
   </a>`;
 }
 
@@ -144,14 +145,14 @@ function buildHome() {
   const lead = posts[0];
   const groups = [...Map.groupBy(posts, (p) => p.displayDate).entries()];
   const sidebar = groups.map(([date, items]) => `
-    <p class="side-day">${esc(date)}</p><ul>${items.map((post, i) => `<li><a href="${postUrl(post)}"${post === lead ? ' class="is-lead"' : ''}><span class="side-no">${i + 1}</span><span><span class="side-title">${esc(post.title)}</span><span class="side-meta">${categories[post.category].label} · ${Math.max(1, Math.round(words(post.body) / 200))} min read</span></span></a></li>`).join('')}</ul>`).join('');
+    <p class="side-day">${esc(date)}</p><ul>${items.map((post, i) => `<li><a href="${postUrl(post)}"${post === lead ? ' class="is-lead"' : ''}><span class="side-no">${i + 1}</span><span><span class="side-title">${esc(post.title)}</span><span class="side-meta">${categories[post.category].label} · ${readMins(post)} min read</span></span></a></li>`).join('')}</ul>`).join('');
   const sections = groups.map(([date, items], gi) => {
     const shown = gi === 0 ? items.slice(1) : items;
     if (!shown.length) return '';
     return `<section class="more-section"><div class="more-head"><h2>${gi === 0 ? 'More From Today' : esc(date)}</h2><span class="more-sub">${esc(date)} · ${items.length} post${items.length === 1 ? '' : 's'}</span></div><div class="story-grid${shown.length >= 3 ? ' three' : ''}">${shown.map(card).join('')}</div></section>`;
   }).join('');
   const latest = groups[0][1];
-  const archive = `<div class="read-col" id="archiveCol"><p class="section-label" id="archive-label"><span class="n">Archive</span> Every post, by day</p><section class="archive-card" id="archive" aria-labelledby="archive-label"><div class="archive-day"><h3>${esc(lead.displayDate)}</h3><span class="dcount">${latest.length} posts</span></div><div class="archive-list">${latest.map((post, i) => `<a href="${postUrl(post)}"><span class="a-no">${i + 1}</span><span><span class="a-title">${esc(post.title)}</span><span class="a-date">${esc(post.displayDate)} · <span class="a-cat">${categories[post.category].label}</span> · Post ${i + 1} of ${latest.length}</span></span></a>`).join('')}</div><p class="archive-empty">More days will stack up here. Next edition: tomorrow.</p></section></div>`;
+  const archive = `<div class="read-col" id="archiveCol"><p class="section-label" id="archive-label"><span class="n">Archive</span> Every post, by day</p><section class="archive-card" id="archive" aria-labelledby="archive-label">${archiveList(posts)}</section></div>`;
   const catStrip = Object.entries(categories).map(([key, cat]) => {
     const items = posts.filter((p) => p.category === key);
     return `<a class="cat-card" href="${url(`/category/${key}/`)}"><h3>${cat.label}</h3><p class="cat-desc">${esc(cat.desc)}</p><span class="cat-count">${items.length} posts · Browse ${cat.label} →</span><ul>${items.map((p) => `<li>${esc(p.title)}</li>`).join('')}</ul></a>`;
@@ -164,7 +165,7 @@ function buildHome() {
         <p class="hero-kicker"><span class="lead-badge">Lead Story</span><span>${esc(lead.displayDate)}</span><a class="cat-chip" href="${url(`/category/${lead.category}/`)}">${categories[lead.category].label}</a></p>
         <h2 class="hero-title" id="hero-title"><a href="${postUrl(lead)}">${esc(lead.title)}</a></h2>
         <p class="hero-excerpt">${esc(lead.excerpt)}</p>
-        <p class="hero-meta"><span class="beat-tag">${esc(lead.beat)}</span><span>${esc(lead.displayDate)}</span><span>${Math.max(1, Math.round(words(lead.body) / 200))} min read</span></p>
+        <p class="hero-meta"><span class="beat-tag">${esc(lead.beat)}</span><span>${esc(lead.displayDate)}</span><span>${readMins(lead)} min read</span></p>
         <a class="read-story" href="${postUrl(lead)}">Read the story →</a>
       </article>
       <div id="moreToday">${sections.split('</section>')[0]}</section></div>
@@ -181,16 +182,16 @@ function buildHome() {
 function buildPosts() {
   for (const post of posts) {
     const usedTerms = [...new Set([...post.body.matchAll(/data-term="([^"]+)"/g)].map((m) => m[1]))];
-    const sameDay = posts.filter((p) => p.date === post.date); const position = sameDay.length - sameDay.indexOf(post); const body = `<div class="back-bar"><a class="back-link" href="${url('/')}">&larr; Back to homepage</a><a class="permalink-link" href="${postUrl(post)}">Permalink</a></div><div class="read-col"><article class="post" id="${post.id}">
+    const sameDay = posts.filter((p) => p.date === post.date); const position = sameDay.indexOf(post) + 1; const body = `<div class="back-bar"><a class="back-link" href="${url('/')}">&larr; Back to homepage</a><a class="permalink-link" href="${postUrl(post)}">#${esc(post.slug)}</a></div><div class="read-col"><article class="post" id="${post.id}">
       <p class="post-kicker"><span class="post-no">Post ${position} of ${sameDay.length}</span><time datetime="${post.date}">${esc(post.displayDate)}</time><span class="read-state" data-state-for="${post.slug}">Unread</span></p>
       <h2 class="post-title">${esc(post.title)}</h2>
-      <p class="post-meta"><span class="beat-tag">${esc(post.beat)}</span><span>${esc(post.displayDate)} · ${esc(post.time)}</span><span>${Math.max(1, Math.round(words(post.body) / 220))} min read</span><a class="cat-chip" href="${url(`/category/${post.category}/`)}">${categories[post.category].label}</a></p>
+      <p class="post-meta"><span class="beat-tag">${esc(post.beat)}</span><span>${esc(post.displayDate)} · ${esc(post.time)}</span><span>${readMins(post)} min read</span><a class="cat-chip" href="${url(`/category/${post.category}/`)}">${categories[post.category].label}</a></p>
       <div class="post-body">
 ${post.body}
         <div class="sources-note"><p class="sources-label">Sources</p><p>${esc(post.sourcesText)}</p></div>
         ${post.factCheck ? `<div class="farm-note"><p class="farm-label">Fact-check note</p><p>${esc(post.factCheck)}</p></div>` : ''}
       </div>
-      <div class="post-foot"><span class="endmark"><b>W</b> End of post · ${esc(post.displayDate)}</span><a class="permalink-link" href="${postUrl(post)}">Permalink</a><button type="button" class="mark-btn" data-mark="${post.slug}" aria-pressed="false">Mark as read</button></div>
+      <div class="post-foot"><span class="endmark"><b>W</b> End of Post ${position} · ${esc(post.displayDate)}</span><a class="permalink-link" href="${postUrl(post)}">Permalink</a><button type="button" class="mark-btn" data-mark="${post.slug}" aria-pressed="false">Mark as read</button></div>
     </article></div>`;
     writePage(`posts/${post.slug}/index.html`, layout({ title: `${post.title} — Willets Point Digest`, description: post.excerpt, canonicalPath: `/posts/${post.slug}/`, body, usedTerms }));
   }
@@ -198,9 +199,9 @@ ${post.body}
 
 function archiveList(items) {
   const byDate = Map.groupBy(items, (p) => p.displayDate);
-  return [...byDate.entries()].map(([date, dayPosts]) => `
-    <div class="archive-day"><h3>${esc(date)}</h3><span class="dcount">${dayPosts.length} post${dayPosts.length === 1 ? '' : 's'}</span></div>
-    <div class="archive-list">${dayPosts.map((post, i) => `<a href="${postUrl(post)}"><span class="a-no">${i + 1}</span><span><span class="a-title">${esc(post.title)}</span><span class="a-date">${esc(post.displayDate)} · <span class="a-cat">${categories[post.category].label}</span></span></span></a>`).join('')}</div>`).join('');
+  return [...byDate.entries()].map(([date, dayPosts]) => { const d = new Date(`${dayPosts[0].date}T12:00:00Z`); const weekday = d.toLocaleDateString('en-US', { weekday: 'long', timeZone: 'UTC' }); const dayNo = Math.round((d - new Date('2026-12-02T12:00:00Z')) / 86400000) + 1; return `
+    <div class="archive-day"><h3>${esc(date)}</h3><span class="dcount">${dayPosts.length} post${dayPosts.length === 1 ? '' : 's'}</span><p class="dnote">${weekday} · Day ${dayNo}${dayNo === 1 ? ' — the Digest begins here.' : ''}</p></div>
+    <div class="archive-list">${dayPosts.map((post, i) => `<a href="${postUrl(post)}"><span class="a-no">${i + 1}</span><span><span class="a-title">${esc(post.title)}</span><span class="a-date">${esc(post.displayDate)} · <span class="a-cat">${categories[post.category].label}</span></span></span></a>`).join('')}</div>`; }).join('');
 }
 
 function buildArchiveAndCategories() {
