@@ -1,0 +1,892 @@
+{
+  "projection-system": {
+    "abbr": "",
+    "name": "Projection System",
+    "full": "A computer model that estimates team wins",
+    "def": "A computer model that estimates how many games a team will win by projecting each player's performance, adding up the roster, and simulating the season many times. It is calculated from player forecasts, expected playing time, and projected run scoring and prevention, then averaged across the simulations.",
+    "example": "ESPN's projection system put the 2027 Mets at 87.5 wins."
+  },
+  "grievance-arbitration": {
+    "abbr": "",
+    "name": "Grievance Arbitration",
+    "full": "A neutral ruling on a contract dispute",
+    "def": "The process by which a neutral arbitrator, not the league or the club, decides disputes over how the collective bargaining agreement applies to a player. It is decided case by case from the contract language and the evidence each side presents, and the ruling binds both sides.",
+    "example": "Grievance arbitration produced the 1975 Seitz decision that ended perpetual reserve."
+  },
+  "player-option": {
+    "abbr": "",
+    "name": "Player Option",
+    "full": "A contract clause the player controls",
+    "def": "A clause that lets the player, not the club, decide whether to stay for an additional season at a preset salary. If he declines, he usually receives any buyout written into the deal and becomes a free agent.",
+    "example": "Bo Bichette exercised his $42 million player option for 2027 with the Mets."
+  },
+  "jaws": {
+    "abbr": "JAWS",
+    "name": "Jaffe WAR Score System",
+    "full": "A Hall of Fame comparison built from career and peak WAR",
+    "def": "Jay Jaffe's Hall of Fame measure. It averages a player's career WAR with the WAR from his best seven seasons, then compares the result with the average Hall of Famer at his position. It is calculated by adding career WAR to peak-seven WAR and dividing by two.",
+    "example": "Keith Hernandez's JAWS case rests on both a long career and a strong seven-year peak."
+  },
+  "total-zone": {
+    "abbr": "",
+    "name": "Total Zone",
+    "full": "A defensive estimate for seasons before modern tracking",
+    "def": "A defensive measure for seasons before modern tracking that estimates runs saved or cost from play-by-play records of where balls were hit and who fielded them. It is calculated by comparing a fielder's success rate in each zone with the league rate and converting the difference into runs.",
+    "example": "Total Zone credits Keith Hernandez with well over 100 runs saved at first base."
+  },
+  "splitter": {
+    "abbr": "",
+    "name": "Splitter",
+    "full": "An offspeed pitch that drops late",
+    "def": "A pitch gripped with the ball split between the index and middle fingers. It leaves the hand looking like a fastball, then falls as it reaches the plate, which is why hitters so often swing over it. Usage is splitter pitches divided by all pitches thrown.",
+    "example": "Rafael Montero threw his splitter 46.6 percent of the time in 2025, more often than his fastball."
+  },
+  "spring-training-invite": {
+    "abbr": "",
+    "name": "Spring-Training Invitation",
+    "full": "A chance to compete in major-league camp",
+    "def": "A clause in a minor-league contract that lets a player attend major-league spring training and compete for a roster spot without first being added to the 40-man roster. He still has to earn both a 40-man place and an active-roster place.",
+    "example": "Montero's December 2026 minor-league deal with the Mets included a spring-training invitation."
+  },
+  "cpbl": {
+    "abbr": "CPBL",
+    "name": "Chinese Professional Baseball League",
+    "full": "Taiwan's top professional baseball league",
+    "def": "Taiwan's top professional league, a six-team circuit whose players can reach MLB organizations through a posting agreement between the leagues. The Mets' Jyun-Yue Tseng was the first player to move through that posting route.",
+    "example": "Tseng saved 91 games in the CPBL before the Mets signed him in December 2026."
+  },
+  "slurve": {
+    "abbr": "",
+    "name": "Slurve",
+    "full": "A breaking pitch between a slider and a curveball",
+    "def": "A breaking ball with the sweep of a slider and some of the drop of a curveball. Pitchers use it to change speeds and eye levels without giving the hitter the bigger, slower break of a traditional curve.",
+    "example": "Tseng pairs his mid-90s fastball with a slurve."
+  },
+  "reserve-clause": {
+    "abbr": "",
+    "name": "Reserve Clause",
+    "full": "The old contract provision that bound a player to one club",
+    "def": "The provision in old player contracts that let a club renew a player's deal year after year, binding him to one team until he was traded, released, or retired. There was no free agency under it. Curt Flood's challenge to the clause, and the arbitration ruling that followed, brought the system down.",
+    "example": "Flood refused a trade in 1969 rather than accept the reserve clause's control over his career."
+  },
+  "play-by-play": {
+    "abbr": "",
+    "name": "Play-by-Play",
+    "full": "The broadcaster who describes the action as it happens",
+    "def": "The lead voice in a broadcast booth, calling each pitch and play as it unfolds and setting the scene between them. The play-by-play announcer carries the game's narrative; the analysts beside him explain what it means.",
+    "example": "Gary Cohen has handled play-by-play on Mets television since SNY launched in 2006."
+  },
+  "analyst": {
+    "abbr": "",
+    "name": "Analyst",
+    "full": "A broadcaster who explains the game, usually a former player",
+    "def": "The color commentator in the booth, typically a retired player, whose job is to explain why things happen: pitch selection, defensive positioning, a hitter's approach. A good analyst teaches without lecturing.",
+    "example": "Keith Hernandez and Ron Darling serve as the analysts alongside Gary Cohen."
+  },
+  "curtain-call": {
+    "abbr": "",
+    "name": "Curtain Call",
+    "full": "A player stepping out of the dugout to acknowledge the crowd",
+    "def": "After a big moment — usually a home run — the crowd keeps cheering until the player comes back out of the dugout and tips his cap or waves. Borrowed from the theater, it is baseball's way of letting a moment breathe.",
+    "example": "Mike Piazza took a curtain call after his eighth-inning homer on September 21, 2001."
+  },
+  "cba": {
+    "abbr": "CBA",
+    "name": "Collective Bargaining Agreement",
+    "full": "The labor contract between the owners and the players union",
+    "def": "The rulebook for the entire business of baseball: salaries, free agency, the draft, roster rules, revenue definitions, and working conditions all live in this one negotiated agreement. When it expires without a replacement, the sport shuts down until a new one is signed.",
+    "example": "The CBA that expired on December 1, 2026 had governed the game since the 2021–22 lockout."
+  },
+  "mlbpa": {
+    "abbr": "MLBPA",
+    "name": "MLB Players Association",
+    "full": "The players union",
+    "def": "The union that represents every major league player in negotiations with the owners. It bargains over the CBA, files grievances, and certifies player agents. It is widely considered the strongest union in American professional sports, largely because its star players have historically fought for benefits that mostly help everyone else.",
+    "example": "The MLBPA has rejected a salary cap in every negotiation since 1994."
+  },
+  "lockout": {
+    "abbr": "",
+    "name": "Lockout",
+    "full": "A work stoppage started by the owners",
+    "def": "The owners' version of a strike: management shuts the doors and keeps the players out until a new labor deal is reached. During a lockout, signings and trades freeze, players cannot use team facilities, and clubs cannot contact players about baseball. A strike, by contrast, is started by the players refusing to work.",
+    "example": "The current lockout began at 12:01 a.m. on December 2, 2026, the moment the old CBA expired."
+  },
+  "salary-cap": {
+    "abbr": "",
+    "name": "Salary Cap",
+    "full": "A hard limit on what each team may spend on players",
+    "def": "A maximum payroll no team is allowed to exceed, used by the NFL, NBA, and NHL. Baseball has never had one. Owners argue a cap creates competitive balance; players argue it mainly suppresses salaries at every level, because the ceiling becomes the anchor for all negotiations beneath it.",
+    "example": "The owners' current proposal: a hard cap of $258.2 million per team starting in 2028."
+  },
+  "salary-floor": {
+    "abbr": "",
+    "name": "Salary Floor",
+    "full": "A minimum every team must spend on players",
+    "def": "The other half of the owners' proposal: a payroll minimum meant to stop low-spending teams from pocketing revenue-sharing money instead of fielding a competitive roster. The union's objection is not to the floor itself but to its being welded to a cap.",
+    "example": "The proposed floor is $180.2 million — 12 teams would have had to add a combined $636 million in 2026 payroll to reach it."
+  },
+  "cbt": {
+    "abbr": "CBT",
+    "name": "Competitive Balance Tax",
+    "full": "Baseball's current soft spending limit, often called the luxury tax",
+    "def": "The system baseball uses instead of a cap. Teams that spend past a set threshold pay a tax on the overage, with rates that climb for repeat offenders. Big spenders can blow through it if they are willing to pay — which is exactly the freedom a hard cap would remove.",
+    "example": "Steve Cohen's Mets have treated the CBT as a cost of doing business rather than a ceiling."
+  },
+  "executive-subcommittee": {
+    "abbr": "",
+    "name": "Executive Subcommittee",
+    "full": "The eight-player panel at the center of union bargaining",
+    "def": "Eight players, elected by the 30 clubhouse player representatives, who form the union's highest governing body between full votes. The subcommittee weighs proposals, sets bargaining priorities, and is the group most directly involved in negotiating a new CBA.",
+    "example": "Tarik Skubal and Marcus Semien both sit on the current subcommittee — Semien is its only holdover from the 2021–22 lockout."
+  },
+  "winter-meetings": {
+    "abbr": "",
+    "name": "Winter Meetings",
+    "full": "Baseball's annual offseason convention",
+    "def": "A December gathering of executives from all 30 teams, agents, and media where a large share of the winter's trades and signings are negotiated in person. When a lockout freezes transactions, the meetings are canceled — there is nothing to meet about.",
+    "example": "The 2026 Winter Meetings, set to open December 7 in San Diego, were canceled when the lockout began."
+  },
+  "war": {
+    "abbr": "WAR",
+    "name": "Wins Above Replacement",
+    "full": "One number estimating a player's total value",
+    "def": "A statistic that adds up everything a player does — hitting, fielding, baserunning, pitching — and expresses it as wins contributed compared with a freely available fill-in player (\"replacement level\"). Roughly: 2 WAR is a solid starter, 5 is an All-Star, 8 is an MVP season. FanGraphs and Baseball-Reference each calculate it slightly differently.",
+    "example": "Skubal's 18.0 WAR since 2024, per FanGraphs, is the most by any starting pitcher in that span.",
+    "formula": "Position player (FanGraphs): WAR = (Batting Runs + Baserunning Runs + Fielding Runs + Positional Adjustment + League Adjustment + Replacement-Level Runs) ÷ Runs Per Win. Runs Per Win is about 9–10 runs and Replacement-Level Runs is about 20 runs per 600 PA. Pitcher WAR swaps in FIP-based pitching runs for the batting / fielding parts. Baseball-Reference uses the same build-up with different inputs, so the two WARs rarely match exactly."
+  },
+  "ops-plus": {
+    "abbr": "OPS+",
+    "name": "OPS+",
+    "full": "On-base plus slugging, adjusted for league and ballpark",
+    "def": "OPS combines how often a hitter gets on base with how much power he hits for. OPS+ then adjusts that number for the league and the hitter's home park and rescales it so 100 is exactly league average. A 120 OPS+ means 20 percent better than average; 80 means 20 percent worse.",
+    "example": "A rookie playing half his games in a tough hitters' park can post a modest OPS and still grade out well above 100 in OPS+.",
+    "formula": "OPS+ = 100 × [ (OBP ÷ park-adjusted league OBP) + (SLG ÷ park-adjusted league SLG) − 1 ]. 100 = exactly league average."
+  },
+  "wrc-plus": {
+    "abbr": "wRC+",
+    "name": "Weighted Runs Created Plus",
+    "full": "Total offensive value, adjusted, on the same 100-is-average scale",
+    "def": "A FanGraphs statistic that rolls a hitter's entire offensive game into one number, adjusted for ballpark and era, with 100 set to league average. It answers the same question as OPS+ but weights each event — walk, single, home run — by its actual run value. Every point above or below 100 is one percent better or worse than average.",
+    "example": "Carson Benge's 118 wRC+ as a rookie means he hit 18 percent better than the league-average hitter.",
+    "formula": "First: wOBA = (0.69×uBB + 0.72×HBP + 0.89×1B + 1.27×2B + 1.62×3B + 2.10×HR) ÷ (AB + BB − IBB + SF + HBP) — weights vary slightly by year. Then wRC = [ (wOBA − league wOBA) ÷ wOBA scale + league Runs ÷ PA ] × PA, and wRC+ = 100 × (park-adjusted wRC ÷ PA) ÷ (league wRC ÷ PA, pitchers excluded). 100 = league average."
+  },
+  "park-factor": {
+    "abbr": "",
+    "name": "Park Factor",
+    "full": "How much a ballpark raises or lowers scoring",
+    "def": "A measure of how much a ballpark raises or lowers scoring compared with a neutral park, estimated from runs scored in that park versus on the road over multiple seasons. A park factor above 100 favors hitters; below 100 favors pitchers; 100 is neutral.",
+    "example": "Citi Field has generally played as a pitcher's park, with a park factor below 100 — part of why OPS+ adjusts for the home park.",
+    "formula": "Compare scoring in a team's home games with scoring in its road games, adjust for the fact that only half the schedule is at home, and express the result against a neutral baseline of 100."
+  },
+  "era": {
+    "abbr": "ERA",
+    "name": "Earned Run Average",
+    "full": "Runs a pitcher allows per nine innings",
+    "def": "The classic pitching statistic: earned runs (runs not caused by errors) allowed, scaled to a full nine-inning game. Lower is better. A 3.00 ERA is excellent; 4.50 is roughly back-of-the-rotation; 2.72, Skubal's 2026 mark, is ace territory.",
+    "example": "The Mets' rotation ranked 23rd in 2026 with a 4.47 ERA — the problem Skubal was signed to fix.",
+    "formula": "ERA = (Earned Runs ÷ Innings Pitched) × 9. Innings Pitched = outs recorded ÷ 3, so 6.1 IP means 6⅓ innings (19 outs), not 6.1."
+  },
+  "whip": {
+    "abbr": "WHIP",
+    "name": "WHIP",
+    "full": "Walks plus hits per inning pitched",
+    "def": "A quick measure of how many baserunners a pitcher allows. Add his walks and hits, divide by innings. Around 1.30 is league average; under 1.10 is elite; Nolan McLean's 1.17 as a rookie was a big part of his breakout.",
+    "example": "Fewer baserunners means fewer big innings — WHIP is often the first number scouts check after ERA.",
+    "formula": "WHIP = (Hits + Walks) ÷ Innings Pitched. Hit batters are not counted in WHIP."
+  },
+  "arbitration": {
+    "abbr": "",
+    "name": "Arbitration",
+    "full": "The salary process for players with three to six years of service",
+    "def": "Before free agency, players with roughly three to six years in the majors have their salaries set through arbitration: the player and team each propose a number, and if they cannot settle, a panel picks one of the two figures. Salaries climb steeply through the three arbitration years as a player's track record grows.",
+    "example": "An extension signed before arbitration, like Benge's, replaces those yearly fights with one long-term deal."
+  },
+  "pre-arb": {
+    "abbr": "",
+    "name": "Pre-Arbitration",
+    "full": "A player's first three seasons, paid near the minimum",
+    "def": "Players with under three years of major league service are paid at or near the league minimum salary, with no real negotiating leverage. It is the cheapest labor in the sport, which is why teams prize young contributors — and why a pre-arbitration extension like Benge's is such a significant commitment by both sides.",
+    "example": "Benge's $130 million deal is the largest pre-arbitration extension in Mets history."
+  },
+  "service-time": {
+    "abbr": "",
+    "name": "Service Time",
+    "full": "The clock that controls a player's career",
+    "def": "The running total of days a player spends on a major league roster. It determines everything: three years to reach arbitration, six years to reach free agency. A full season counts 172 days, which is why a prospect's call-up date can be worth millions of dollars years later.",
+    "example": "Benge banked a full year of service in 2026, leaving five years of club control when he signed his extension."
+  },
+  "free-agency": {
+    "abbr": "",
+    "name": "Free Agency",
+    "full": "The right to sell your services to any team",
+    "def": "After six years of service time, a player can sign with any club at whatever price the market sets. Free agency is the engine of baseball salaries — and the thing a salary cap is designed to restrain, since capped teams cannot bid freely for the best players.",
+    "example": "Skubal reached free agency after 2026 and signed the largest pitching contract in history."
+  },
+  "club-option": {
+    "abbr": "",
+    "name": "Club Option",
+    "full": "A contract year the team chooses whether to activate",
+    "def": "An extra season at the end of a contract that happens only if the team wants it, usually at a set salary, sometimes with a smaller buyout payment if the team declines. It gives the club a free look: keep the player if he is still good, walk away if he is not.",
+    "example": "Benge's deal includes a $26 million club option for 2035 — a potential ninth year, at the Mets' choice."
+  },
+  "opt-out": {
+    "abbr": "",
+    "name": "Opt-Out",
+    "full": "A contract clause letting the player leave early",
+    "def": "A scheduled point in a long contract where the player can void the remaining years and re-enter free agency, usually after a strong season has raised his market value. Teams dislike them; stars demand them. Skubal's deal notably has none — and neither does Benge's.",
+    "example": "Juan Soto's contract contains an opt-out after the 2029 season."
+  },
+  "no-trade-clause": {
+    "abbr": "",
+    "name": "No-Trade Clause",
+    "full": "The right to veto any trade",
+    "def": "A contract provision giving a player the power to block a trade. A full no-trade clause covers all 29 other teams; partial clauses list specific destinations. It is both protection and leverage, and it is standard in contracts of Skubal's size.",
+    "example": "Skubal's nine-year deal includes a full no-trade clause."
+  },
+  "deferred-money": {
+    "abbr": "",
+    "name": "Deferred Money",
+    "full": "Salary paid years after it is earned",
+    "def": "Part of a contract's value is pushed into the future — sometimes a decade or more past the final season. Deferrals lower a deal's present-day cost and its luxury-tax hit while keeping the headline number large. The player trades immediacy for total dollars.",
+    "example": "Skubal's contract defers $30 million, with some payments running from 2038 onward."
+  },
+  "signing-bonus": {
+    "abbr": "",
+    "name": "Signing Bonus",
+    "full": "Money paid up front, on top of salary",
+    "def": "A lump sum paid when the contract is signed, separate from the yearly salaries. For the player it is immediate, guaranteed cash; in a lockout winter it carries extra weight, since bonus money can be structured to arrive even while the sport is shut down.",
+    "example": "Skubal's $45 million signing bonus was reported to be payable regardless of the lockout."
+  },
+  "drs": {
+    "abbr": "DRS",
+    "name": "Defensive Runs Saved",
+    "full": "A fielding metric estimating runs a defender prevents",
+    "def": "A statistic that compares every play a fielder makes — range, arm, positioning — against what an average fielder would have done, and converts the difference into runs. Zero is average; plus-10 over a season is excellent; plus-20 is Gold Glove territory.",
+    "example": "A.J. Ewing saved 10 runs in center field as a rookie, tied for sixth among NL outfielders.",
+    "formula": "DRS = Range Runs + Throwing-Arm Runs + Double-Play Runs + Good-Play / Misplay Runs, with smaller parts for bunts, stolen bases, and positioning depending on position (Sports Info Solutions). The range part is scored play by play: for each batted ball, p = the share of average fielders who make that play (by location, speed, and type). Make it and you are credited (1 − p) × the run value of the out; miss it and you are debited p × that run value. Add up every play all season — 0 is average."
+  },
+  "statcast": {
+    "abbr": "",
+    "name": "Statcast",
+    "full": "MLB's camera-and-radar measurement system",
+    "def": "The tracking technology installed in every ballpark that measures the speed and path of the ball, every throw, and every runner, many times per second. It powers the numbers behind modern analysis: exit velocity, sprint speed, arm strength, and outfielder jump.",
+    "example": "Statcast clocked Benge's two throws home against San Diego at 99.9 and 103.9 mph — a first in the system's era."
+  },
+  "aav": {
+    "abbr": "AAV",
+    "name": "Average Annual Value",
+    "full": "A contract's total value divided by its years",
+    "def": "The yearly average of a deal, used for luxury-tax accounting and for comparing contracts of different lengths. A nine-year, $450 million deal has a $50 million AAV even if the actual salary jumps around year to year, and deferrals can lower the present-day AAV.",
+    "example": "Benge and Ewing together carry about $28.1 million in AAV — roughly half of Soto's $51 million AAV.",
+    "formula": "AAV = Total contract value ÷ Contract years. For luxury-tax (CBT) purposes, deferred money is first discounted to its present value, so the CBT AAV can be lower than the headline average."
+  },
+  "active-roster": {
+    "abbr": "",
+    "name": "Active Roster",
+    "full": "The 26 players eligible to play each day",
+    "def": "The players a club can use in a game that day — usually 13 position players and 13 pitchers. Everyone on the active roster is also on the 40-man roster, but not everyone on the 40-man is active. Rosters expand slightly in September.",
+    "example": "When the Digest talks about a bench bat or a sixth starter, it is talking about how those 26 spots get used."
+  },
+  "babip": {
+    "abbr": "BABIP",
+    "name": "Batting Average on Balls in Play",
+    "full": "How often batted balls that stay in the park fall for hits",
+    "def": "Home runs and strikeouts are removed, and what is left is a hitter's or pitcher's average on balls fielders could actually play. League average sits around .290–.300. A mark far above or below that often signals luck, hard contact, weak contact, or defense — and it tends to drift back toward a player's career norm over time.",
+    "example": "A pitcher with a great ERA but a very low BABIP may have had more than his share of hard-hit balls caught.",
+    "formula": "BABIP = (H − HR) ÷ (AB − K − HR + SF)."
+  },
+  "barrel": {
+    "abbr": "",
+    "name": "Barrel",
+    "full": "A batted ball hit at the ideal speed and angle",
+    "def": "Statcast's label for contact that combines a high exit velocity with a launch angle in the range that produces extra-base hits and home runs most often. Barrels are one of the clearest signs a hitter's power is real rather than a hot week. The percentage form — how often a hitter produces one — is Barrel Rate, which is the number the coverage actually cites (see that entry).",
+    "example": "When a young Met starts barrelling the ball regularly, the Digest reads it as a skill, not just a streak."
+  },
+  "barrel-rate": {
+    "abbr": "Barrel%",
+    "name": "Barrel Rate",
+    "full": "The share of a hitter's batted balls that are barrels",
+    "def": "A barrel is one perfectly squared-up batted ball; barrel rate is how often a hitter produces one, as a percentage of his batted balls. It is the cleanest single measure of how often a hitter truly squares the ball up — the rate at which he makes the kind of contact that becomes extra-base hits and home runs. League average sits around 7–8 percent; 12 percent and up is elite power contact.",
+    "example": "Sal Stewart's 12.2% barrel rate in 2026 is the 'real thunder in the bat' in the Rookie of the Year piece — he did his damage on mistakes, where Carson Benge's value came from contact and approach.",
+    "formula": "Barrel Rate = Barrels ÷ Batted Ball Events × 100. A barrel (Statcast) requires an exit velocity of at least 98 mph with a launch angle of 26–30°; the angle window widens as exit velocity rises, to roughly 8–50° at 116+ mph. Baseball Savant also publishes Barrels per plate appearance: Barrels ÷ PA × 100."
+  },
+  "batting-average": {
+    "abbr": "AVG",
+    "name": "Batting Average",
+    "full": "Hits divided by at-bats",
+    "def": "The oldest hitting statistic: hits per at-bat, with walks not counted as at-bats. A .300 hitter is excellent and a .250 hitter is around league average, but average alone says nothing about walks or power — which is why the Digest usually pairs it with on-base percentage and slugging.",
+    "example": "Benge hit .282 as a rookie — strong on its own, and stronger alongside his .346 on-base percentage.",
+    "formula": "AVG = Hits ÷ At-Bats."
+  },
+  "blown-save": {
+    "abbr": "BS",
+    "name": "Blown Save",
+    "full": "A save chance a reliever fails to convert",
+    "def": "A reliever enters in a save situation — his team ahead by three or fewer late — and gives up the lead. He can still end up with the win if his team retakes the lead, which is why blown saves and wins sometimes appear in the same box score.",
+    "example": "Late-inning depth matters because one blown save in October can swing a whole series."
+  },
+  "bullpen": {
+    "abbr": "",
+    "name": "Bullpen",
+    "full": "A team's relief pitchers, and the place they warm up",
+    "def": "Both meanings travel together: the group of relievers who pitch after the starter, and the mound area where they warm up. Modern bullpens are specialized — closer, setup arms, left-on-left matchups, and long relief for when a starter exits early.",
+    "example": "The Digest's open question for 2027 is not the closer; it is whether the Mets have one more trusted late-inning arm behind him."
+  },
+  "closer": {
+    "abbr": "",
+    "name": "Closer",
+    "full": "The reliever trusted with the final outs",
+    "def": "The reliever a manager saves for the ninth inning with a lead, usually his highest-leverage arm. The role is defined by situation more than by inning alone — some teams now use their best reliever earlier against the heart of an order.",
+    "example": "Devin Williams is pencilled in as the Mets' closer for 2027."
+  },
+  "designated-for-assignment": {
+    "abbr": "DFA",
+    "name": "Designated for Assignment",
+    "full": "Removed from the 40-man roster, with a short window to resolve his status",
+    "def": "A club removes a player from its 40-man roster to make room for someone else. The club then has a limited window to trade him, place him on waivers, release him, or — if he clears waivers and can be assigned — send him to the minors. Fans often shorten it to 'DFA'd.'",
+    "example": "A fringe reliever is often the DFA candidate when a team needs a 40-man spot for a signing."
+  },
+  "designated-hitter": {
+    "abbr": "DH",
+    "name": "Designated Hitter",
+    "full": "A hitter who bats in place of the pitcher",
+    "def": "A lineup spot for a player who hits but does not play the field that day. Both leagues now use the DH, which is why the Digest can talk about seven infield names for four spots plus the DH — the extra spot is a real at-bat, not just a bench role.",
+    "example": "A crowded infield can spill one regular bat into the DH spot rather than onto the bench."
+  },
+  "draft": {
+    "abbr": "",
+    "name": "MLB Draft",
+    "full": "The annual amateur draft each June",
+    "def": "The process by which clubs select eligible high-school, college, and junior-college players and gain the exclusive right to sign them. Unlike the NFL or NBA drafts, most picks are years from the majors, which is why draft position and signing bonuses shape a farm system long before a player reaches Queens.",
+    "example": "Benge was the 19th overall pick in the 2024 draft; Ewing was a fourth-round pick, 134th overall, in 2023."
+  },
+  "exit-velocity": {
+    "abbr": "",
+    "name": "Exit Velocity",
+    "full": "How hard a ball leaves the bat",
+    "def": "Statcast's measurement, in miles per hour, of a batted ball's speed off the bat. Harder contact gives fielders less time and produces hits more often. Average and maximum exit velocity are both used — the maximum is often read as a glimpse of a hitter's raw ceiling.",
+    "example": "A prospect whose exit velocities jump at a new level has usually made a real change, not just gotten hot."
+  },
+  "farm-system": {
+    "abbr": "",
+    "name": "Farm System",
+    "full": "A club's network of minor-league teams and prospects",
+    "def": "The affiliated minor-league levels below the majors — from rookie ball up through Triple-A — where drafted and signed players develop. 'The farm' is shorthand for the whole pipeline: the players, the affiliates like Syracuse and Binghamton, and the future trade chips and call-ups they represent.",
+    "example": "Benge and Ewing reaching the majors in the same rookie class is the farm working exactly as designed."
+  },
+  "fip": {
+    "abbr": "FIP",
+    "name": "Fielding Independent Pitching",
+    "full": "An ERA-like number built only from what a pitcher controls most",
+    "def": "FIP estimates what a pitcher's ERA should have been from strikeouts, walks, hit batters, and home runs — the outcomes least affected by defense and luck on balls in play. It is scaled to look like ERA. When FIP and ERA disagree by a lot, analysts ask whether defense, sequencing, or luck explains the gap.",
+    "example": "A starter with a 4.40 ERA and a 3.60 FIP is often a better bet going forward than the ERA alone suggests.",
+    "formula": "FIP = [ (13 × HR + 3 × (BB + HBP) − 2 × K) ÷ IP ] + FIP constant. The constant (about 3.05–3.20, set fresh each year) is chosen so that league FIP equals league ERA that season."
+  },
+  "forty-man-roster": {
+    "abbr": "",
+    "name": "40-Man Roster",
+    "full": "The full list of players a club controls for its major-league team",
+    "def": "Forty players: the 26 on the active roster plus others in the minors, on certain injured lists, or otherwise held for call-up. Only players on the 40-man can be brought up to the majors, and protecting a prospect from the Rule 5 draft means adding him to this list before the deadline.",
+    "example": "Every signing needs a 40-man spot — which is why a signing is so often followed by a DFA."
+  },
+  "games-back": {
+    "abbr": "GB",
+    "name": "Games Back",
+    "full": "How far a team trails in the standings",
+    "def": "The distance between a team and the club ahead of it, counting both wins and losses so a team can be a half-game back when the clubs have played a different number of games. It is the standings language the Digest will use all summer.",
+    "example": "The 2026 Mets finished last; in a pennant race, the same column would read as games back of first place.",
+    "formula": "GB = [ (Wins_leader − Wins_trailer) + (Losses_trailer − Losses_leader) ] ÷ 2."
+  },
+  "hold": {
+    "abbr": "HLD",
+    "name": "Hold",
+    "full": "A setup reliever preserving a save situation",
+    "def": "Credited to a reliever who enters in a save situation, records at least one out, and leaves with the lead intact without finishing the game. Holds are unofficial compared with saves, but they are the quickest way to see which middle relievers a manager actually trusts.",
+    "example": "A bullpen's hold leaders are usually the bridge between the starter and the closer."
+  },
+  "injured-list": {
+    "abbr": "IL",
+    "name": "Injured List",
+    "full": "The roster list for players who cannot play",
+    "def": "Players placed on the IL come off the active roster while they recover. The standard stay for position players is 10 days and for pitchers 15 days, with a 60-day list for longer injuries that also frees a 40-man spot. You will also hear the older term 'disabled list' — it means the same thing.",
+    "example": "A returning starter like Tylor Megill, coming back from Tommy John surgery, comes off the injured list only after a rehab assignment."
+  },
+  "launch-angle": {
+    "abbr": "",
+    "name": "Launch Angle",
+    "full": "The vertical angle at which a ball leaves the bat",
+    "def": "Measured by Statcast in degrees. Ground balls are low or negative, line drives sit roughly in the teens and twenties, and home-run contact usually lives higher. Read together with exit velocity, launch angle explains why two balls hit equally hard can end as a grounder and a homer.",
+    "example": "Hitters who lift the ball without losing hard contact are the ones whose power tends to survive a promotion."
+  },
+  "magic-number": {
+    "abbr": "",
+    "name": "Magic Number",
+    "full": "The countdown to clinching",
+    "def": "The combination of a leading team's wins and the trailing team's losses needed for the leader to clinch a division or a playoff spot. Each win or rival loss drops it by one; at zero, the race is over. Its mirror image, for a team being chased, is sometimes called the elimination number.",
+    "example": "Magic numbers belong to September — the Digest will count them down when the Mets are in a race.",
+    "formula": "Magic Number = 163 − Wins_leader − Losses_trailer (for a 162-game season). More generally: games remaining for the leader + 1 − (Losses_trailer − Losses_leader)."
+  },
+  "minor-league-option": {
+    "abbr": "",
+    "name": "Minor League Option",
+    "full": "The right to send a 40-man player to the minors",
+    "def": "A player on the 40-man roster can be 'optioned' to the minors without first passing through waivers, but only in a limited number of option years. Once those years are used up, a club generally needs the player's consent or must expose him to waivers to send him down — which is why 'out of options' players so often make an Opening Day roster.",
+    "example": "Roster depth in March often turns on who still has an option left, not just who had the best spring."
+  },
+  "obp": {
+    "abbr": "OBP",
+    "name": "On-Base Percentage",
+    "full": "How often a hitter reaches base per plate appearance",
+    "def": "Hits, walks, and hit-by-pitches divided by plate appearances (with a small adjustment for sacrifice flies). Unlike batting average, it credits the walk. Around .320 is league average; .360 and above is excellent. It is the first number in a slash line like .282/.346/.430.",
+    "example": "Benge's .346 OBP as a rookie is why his .282 average played even better than it looks.",
+    "formula": "OBP = (H + BB + HBP) ÷ (AB + BB + HBP + SF)."
+  },
+  "oaa": {
+    "abbr": "OAA",
+    "name": "Outs Above Average",
+    "full": "Statcast's range-based fielding metric",
+    "def": "For each batted ball, Statcast estimates the chance an average fielder makes the play, then credits or debits the fielder for the outcome. Added up, it measures range in outs rather than runs. It is especially useful for comparing outfielders and middle infielders.",
+    "example": "OAA and Defensive Runs Saved do not always agree — the Digest will say which one it is using and why.",
+    "formula": "OAA = Σ over every chance of one play's value: if an out is made, (1 − catch probability); if no out is made, (− catch probability). Catch probability is Statcast's 0–100% estimate for that play from the distance the fielder must cover, the time he has, the direction he must move, and how close the wall is. So: make a 30%-probability play = +0.70 OAA; miss a 90%-probability play = −0.90 OAA. Add up the whole season — 0 is average."
+  },
+  "ops": {
+    "abbr": "OPS",
+    "name": "On-Base Plus Slugging",
+    "full": "OBP and slugging added together",
+    "def": "A quick, rough measure of overall hitting: how often a player gets on base plus how much power he hits for. Around .730 is league average, .800 is good, and .900 or better is star-level. OPS+ and wRC+ refine the same idea by adjusting for park and league.",
+    "example": "A slash line's second and third numbers added together give you OPS at a glance.",
+    "formula": "OPS = OBP + SLG. See the OBP and Slugging entries for how each half is calculated."
+  },
+  "plate-appearance": {
+    "abbr": "PA",
+    "name": "Plate Appearance",
+    "full": "Every completed trip to the plate",
+    "def": "A broader count than at-bats: it includes walks, hit-by-pitches, and sacrifices, so it measures total opportunities rather than only swings that end in a hit or an out. Rate stats like walk rate and strikeout rate are built on plate appearances.",
+    "example": "When the Digest says a hitter walked in 12 percent of his trips, the denominator is plate appearances."
+  },
+  "platoon": {
+    "abbr": "",
+    "name": "Platoon",
+    "full": "Sharing one position based on the opposing pitcher",
+    "def": "Two players split a job by handedness — the left-handed hitter starts against right-handed pitching, the right-handed hitter against lefties — because most hitters perform better with the platoon advantage. It is also why a right-handed bench bat matters on a left-heavy roster.",
+    "example": "With all three starting Mets outfielders hitting left-handed, the fourth-outfielder spot is a natural platoon and late-game counter."
+  },
+  "posting-system": {
+    "abbr": "",
+    "name": "Posting System",
+    "full": "How players under contract in Japan or Korea can move to MLB",
+    "def": "An agreement that lets a Japanese or Korean club 'post' a player before he has the service needed for outright free agency. MLB teams can then negotiate with him, and his former club receives a release fee tied to the size of his contract if he signs.",
+    "example": "The posting system is how established stars from Japan reach the majors before their late twenties."
+  },
+  "prospect": {
+    "abbr": "",
+    "name": "Prospect",
+    "full": "A minor leaguer projected to reach the majors",
+    "def": "Not every minor leaguer is a prospect — the word implies a realistic path to a major-league role, based on tools, performance, age for his level, and position. Prospect rankings weigh ceiling against risk, which is why a polished college bat and a raw teenage arm can sit side by side on the same list.",
+    "example": "Jonah Tong's first major-league look in 2026 is what a prospect graduating looks like."
+  },
+  "qualifying-offer": {
+    "abbr": "QO",
+    "name": "Qualifying Offer",
+    "full": "A one-year contract offered to keep draft-pick compensation attached",
+    "def": "Before a departing free agent leaves, his club can offer him a one-year deal at a set league-wide salary. If he declines and signs elsewhere, his old club receives a compensatory draft pick and his new club can lose a pick — a cost that sometimes cools a player's market.",
+    "example": "Whether the Mets extend a qualifying offer is one of the first decisions of any winter with a major free agent leaving."
+  },
+  "quality-start": {
+    "abbr": "QS",
+    "name": "Quality Start",
+    "full": "At least six innings with no more than three earned runs",
+    "def": "A simple starter benchmark: length plus run prevention in the same outing. It is a blunt tool — six innings and three runs qualifies, while five scoreless innings does not — but a season full of them describes a rotation that keeps its team in games.",
+    "example": "A proven No. 3 starter, the Mets' clearest remaining need, is valuable largely because quality starts are his default."
+  },
+  "rehab-assignment": {
+    "abbr": "",
+    "name": "Rehab Assignment",
+    "full": "Minor-league games played while returning from injury",
+    "def": "A player on the injured list can play in minor-league games to rebuild timing and stamina without coming off the IL. Pitchers get a longer window than position players. How a player performs and, more importantly, how he recovers the next day drives the call-up decision.",
+    "example": "Megill's return from Tommy John surgery will run through a rehab assignment before it reaches Citi Field."
+  },
+  "revenue-sharing": {
+    "abbr": "",
+    "name": "Revenue Sharing",
+    "full": "Money moved from higher-revenue clubs to lower-revenue clubs",
+    "def": "Clubs pool a share of local revenues and redistribute it, with the stated goal of narrowing the spending gap between big-market and small-market teams. How that money must be spent — and whether a floor should force it onto payroll — is a central fight in the current labor talks.",
+    "example": "The owners' proposed floor is, in part, an argument about what revenue-sharing money is for."
+  },
+  "rbi": {
+    "abbr": "RBI",
+    "name": "Runs Batted In",
+    "full": "Runs that score because of a hitter's plate appearance",
+    "def": "A run credited to the batter when his hit, walk, sacrifice, or productive out brings a runner home (with some exceptions, like a double play or an error). RBI totals depend heavily on how often teammates are on base, so the Digest treats them as context, not as a stand-alone measure of a hitter.",
+    "example": "Benge drove in 65 runs as a rookie — a counting total that reflects both his hitting and his lineup spot."
+  },
+  "risp": {
+    "abbr": "RISP",
+    "name": "Runners in Scoring Position",
+    "full": "Any at-bat with a runner on second or third base",
+    "def": "The situations where a hit usually scores a run. Splits with runners in scoring position are the traditional measure of 'clutch' hitting, but they cover only a slice of a season and swing wildly year to year, which is why modern analysis treats them as context rather than a skill grade on their own.",
+    "example": "Sal Stewart hit .301 with 12 home runs and 87 RBI with RISP in 2026; Carson Benge hit .254 with 1 home run and 39 RBI — the honest core of Stewart's Rookie of the Year case."
+  },
+  "run-value": {
+    "abbr": "",
+    "name": "Statcast Run Value",
+    "full": "Baseball Savant's runs-added accounting, split by phase of the game",
+    "def": "Baseball Savant prices everything a player does in runs, in three separate ledgers: Batting Run Value (what his plate appearances were worth), Baserunning Run Value (steals and extra bases taken or given away), and Fielding Run Value (range, arm, and plays made or missed). Added together they show where a player's value actually lives — and what a box score leaves out. Roughly ten runs equals one win.",
+    "example": "Benge's 2026 total was +28 runs (+16 batting, +4 baserunning, +8 fielding); Stewart's was +6 (+14 batting, −4 baserunning, −4 fielding).",
+    "formula": "Total Run Value = Batting Run Value + Baserunning Run Value + Fielding Run Value. Each play is priced by run expectancy (RE24): Run Value of a play = expected runs after the play − expected runs before it, given the base-out situation, summed over the season. For fielding, Statcast also converts Outs Above Average into runs at roughly 0.7–0.9 runs per out (it varies by position) and adds arm value on top."
+  },
+  "rule-5-draft": {
+    "abbr": "",
+    "name": "Rule 5 Draft",
+    "full": "The December draft of unprotected minor leaguers",
+    "def": "Players who have spent several years in the minors and are not on a 40-man roster can be selected by another club for a set fee. The selecting club must keep the player on its active roster for the next season or offer him back. It is how teams occasionally find a reliever or a bench piece their old club had no room to protect.",
+    "example": "The 40-man decisions each November are really Rule 5 protection decisions."
+  },
+  "expansion-draft": {
+    "abbr": "",
+    "name": "Expansion Draft",
+    "full": "How a brand-new team builds its first roster",
+    "def": "The process where a new team picks unprotected players from existing teams to build its first roster. Existing clubs protect their best players first, so what is left is usually veterans past their prime, fringe players, and young players who are not ready — which is why expansion teams almost always start at the bottom.",
+    "example": "The 1962 Mets were built through an expansion draft — and lost 120 games with what it gave them."
+  },
+  "draft-lottery": {
+    "abbr": "",
+    "name": "Draft Lottery",
+    "full": "A drawing that sets the order of the top amateur draft picks",
+    "def": "A drawing that sets the order of the top amateur draft picks among teams that missed the playoffs. Instead of the worst team automatically picking first, the lottery gives the non-playoff teams weighted chances at the top picks — a system meant to reward trying to win rather than losing on purpose.",
+    "example": "The draft lottery is on hold during the 2026 lockout, along with the Rule 5 draft and arbitration filings."
+  },
+  "save": {
+    "abbr": "SV",
+    "name": "Save",
+    "full": "Finishing a win while protecting a late lead",
+    "def": "Credited to a reliever who finishes a winning game and meets one of the lead-and-innings conditions — most commonly entering with a lead of three or fewer in the ninth. Saves measure opportunity as much as skill, which is why the Digest looks at the innings and leverage behind the total.",
+    "example": "Devin Williams saved 16 games in 2026; Kodai Senga even finished games out of the bullpen, with eight saves."
+  },
+  "silver-slugger": {
+    "abbr": "",
+    "name": "Silver Slugger",
+    "full": "The annual award for the best hitter at each position",
+    "def": "Given every year in both leagues to the best offensive player at each position, as voted on by managers and coaches — who are not allowed to vote for players on their own team. It is the hitting counterpart to the Gold Glove: the Gold Glove grades the glove, the Silver Slugger grades the bat, position by position. There is no formula; it is a vote, which is why a great season can still lose to a greater one at the same position.",
+    "example": "In 1996 the National League's outfield Silver Sluggers went to Barry Bonds, Ellis Burks and Gary Sheffield, and the catcher's to Mike Piazza — so Bernard Gilkey's 30-homer, 117-RBI season and Todd Hundley's record 41 home runs both went home empty-handed."
+  },
+  "slugging": {
+    "abbr": "SLG",
+    "name": "Slugging Percentage",
+    "full": "Total bases divided by at-bats",
+    "def": "A power measure that weights a double as two, a triple as three, and a home run as four, rather than counting every hit as one. Around .400 is league average and .500 or better is serious power. It is the third number in a slash line.",
+    "example": "Benge slugged .430 as a rookie — solid power, with room the Mets expect to grow.",
+    "formula": "SLG = Total Bases ÷ At-Bats = (Singles + 2×Doubles + 3×Triples + 4×Home Runs) ÷ AB."
+  },
+  "spin-rate": {
+    "abbr": "",
+    "name": "Spin Rate",
+    "full": "How fast a pitch rotates, in revolutions per minute",
+    "def": "Statcast and trackers measure a pitch's spin, which shapes how much it moves: high-spin fastballs can appear to 'rise' relative to a hitter's expectation, and high-spin breaking balls bite harder. Spin alone is not quality — direction and location matter — but a sudden spin jump or drop often tracks a new pitch, a grip change, or an injury.",
+    "example": "When a pitcher adds a pitch in spring training, spin rate is one of the first clues it is real."
+  },
+  "strikeout-rate": {
+    "abbr": "K%",
+    "name": "Strikeout Rate",
+    "full": "Strikeouts per plate appearance (for hitters) or per batter faced (for pitchers)",
+    "def": "The share of trips to the plate that end in a strikeout. For a pitcher, a high K% is the clearest sign of bat-missing stuff; for a hitter, it is a cost weighed against walks and power. Its partner is walk rate, BB%, and the gap between the two tells you a lot about command and approach.",
+    "example": "Christian Scott's excellent strikeout rate in his return from Tommy John surgery is why the Mets can dream on his ceiling.",
+    "formula": "K% = Strikeouts ÷ Plate Appearances (for a hitter) or Strikeouts ÷ Batters Faced (for a pitcher). Its partner is the same shape: BB% = Walks ÷ PA (or ÷ BF)."
+  },
+  "trade-deadline": {
+    "abbr": "",
+    "name": "Trade Deadline",
+    "full": "The last day teams can make most trades each summer",
+    "def": "In late July or early August, the window for trading major leaguers closes, forcing contenders to buy, rebuilding clubs to sell, and everyone to decide what they actually are. Prices spike because the supply of available help is fixed and the pennant race is not.",
+    "example": "Skubal's 2026 move from Detroit to the Dodgers is the kind of deadline deal the Digest will unpack when the Mets are buyers or sellers."
+  },
+  "waivers": {
+    "abbr": "",
+    "name": "Waivers",
+    "full": "The process that lets other clubs claim a player first",
+    "def": "When a club wants to remove a player from its roster in certain ways, the other 29 clubs get a chance, in a set order, to claim him and assume his contract. If nobody claims him, he has 'cleared waivers' and can be sent to the minors or released, subject to his service and contract rights.",
+    "example": "A veteran who clears waivers and accepts a minor-league assignment becomes depth rather than a departure."
+  },
+  "wild-card": {
+    "abbr": "",
+    "name": "Wild Card",
+    "full": "A playoff spot for a team that did not win its division",
+    "def": "Each league sends its division winners plus its best remaining teams — currently three per league — to the postseason as wild cards, who open in a short best-of-three series. It keeps more teams in the race deeper into September, at the cost of making a 162-game winner play a coin-flip round.",
+    "example": "For a team built like the 2027 Mets, the wild card is the floor of expectations, not the goal."
+  },
+  "expected-stats": {
+    "abbr": "xBA / xwOBA",
+    "name": "Expected Stats",
+    "full": "Statcast estimates of what contact deserved",
+    "def": "Expected batting average (xBA), expected slugging (xSLG), and expected wOBA (xwOBA) judge a batted ball by its exit velocity and launch angle, comparing it with similar contact across the league. They strip out defense and luck to ask a simpler question: based on how the ball was hit, what should have happened?",
+    "example": "A hitter whose xBA sits well above his actual average has usually been robbed more than fooled.",
+    "formula": "For one batted ball: xBA = the share of past batted balls in the same exit-velocity + launch-angle bucket that became hits. Season xBA = (Σ of every batted ball's xBA) ÷ balls in play. xSLG and xwOBA use the identical lookup, except each bucket is weighted by the bases (for xSLG) or the wOBA value (for xwOBA) those balls actually produced."
+  },
+  "continental-league": {
+    "abbr": "",
+    "name": "Continental League",
+    "full": "William Shea's proposed third major league, 1959–60",
+    "def": "The third major league announced by New York lawyer William Shea, with Branch Rickey as its president, in 1959 — franchises planned for New York, Houston, Denver, Toronto, Minneapolis–St. Paul, Atlanta, Dallas–Fort Worth and Buffalo. It never played a game. The threat was the point: with real cities and real owners lined up, the established leagues agreed to expand instead, and the National League's answer for 1962 was the Mets and the Houston Colt .45s.",
+    "example": "Joan Payson's group held the Continental League's New York franchise; when the league folded, the National League awarded that same group the Mets."
+  },
+  "expansion-team": {
+    "abbr": "",
+    "name": "Expansion Team",
+    "full": "A brand-new franchise a league adds",
+    "def": "A new club created by a league, stocked at first through an expansion draft in which the existing clubs make some of their players available — protecting their best men first. Expansion teams usually start at the bottom for exactly that reason, which is how the 1962 Mets, one of the National League's two first expansion clubs of the twentieth century, came to lose 120 games.",
+    "example": "The Mets and the Houston Colt .45s joined the National League as expansion teams in 1962, taking the league from eight teams to ten."
+  },
+  "sabermetrics": {
+    "abbr": "",
+    "name": "Sabermetrics",
+    "full": "The statistical analysis of baseball records",
+    "def": "The empirical study of baseball through its statistics: asking what actually produces runs and wins, and testing the sport's received wisdom against the record. The word was coined by Bill James in 1980, from SABR, the Society for American Baseball Research. It began as an outsider's hobby in the 1977 Baseball Abstract and became, over the following decades, the working method of every major league front office.",
+    "example": "Oakland's early-2000s bet on on-base percentage is the most famous front-office application of sabermetrics."
+  },
+  "catch-probability": {
+    "abbr": "",
+    "name": "Catch Probability",
+    "full": "Statcast's estimate of how likely an outfielder is to catch a given fly ball",
+    "def": "For every ball hit to the outfield, Statcast estimates the percentage chance an average outfielder makes the catch, from how far he has to run, how much time the ball gives him, which direction he has to go, and how close the wall is. A catch rated under 25 percent is a five-star play; one rated above 95 percent is routine. It is the input that turns a diving grab from an argument into a number, and it feeds the range side of Outs Above Average.",
+    "example": "Catch probability is how the Digest can say one center fielder's running catch was harder than another's without relying on how it looked.",
+    "formula": "Catch Probability is built, not counted: Statcast models each opportunity from four measured inputs — the distance the fielder must cover (feet), the time available (seconds, from contact to the ball's arrival), the direction of the run (toward or away from the plate changes the difficulty), and the fielder's proximity to the wall. The model is trained on how often comparable opportunities were caught across the league, and returns a probability from 0 to 100 percent for that one play."
+  },
+  "fwar": {
+    "abbr": "fWAR",
+    "name": "fWAR",
+    "full": "Wins Above Replacement as calculated by FanGraphs",
+    "def": "WAR as calculated by FanGraphs: one number for a player's total value, measured in wins over a freely available minor-league replacement. FanGraphs builds the fielding side of its number on Ultimate Zone Rating.",
+    "example": "Benge landed on 4.3 in both fWAR and bWAR in 2026 — when the two versions agree, the number is sturdier than either one alone.",
+    "formula": "Calculated the same way as WAR: (Batting Runs + Baserunning Runs + Fielding Runs (from UZR) + Positional Adjustment + League Adjustment + Replacement-Level Runs) ÷ Runs Per Win, where Runs Per Win is about 9–10 runs."
+  },
+  "bwar": {
+    "abbr": "bWAR",
+    "name": "bWAR",
+    "full": "Wins Above Replacement as calculated by Baseball-Reference",
+    "def": "WAR as calculated by Baseball-Reference. Same idea as fWAR, different defensive numbers inside: Baseball-Reference builds the fielding side of its number on Defensive Runs Saved.",
+    "example": "For hitters the two WARs usually land within a win of each other; Benge was 4.3 in both in 2026.",
+    "formula": "Calculated the same way as WAR: batting, baserunning and fielding runs (fielding from DRS) plus the positional and league adjustments and replacement-level runs, all divided by Runs Per Win (about 9–10 runs)."
+  },
+  "replacement-level": {
+    "abbr": "",
+    "name": "Replacement Level",
+    "full": "The baseline WAR measures against",
+    "def": "The production a team could get for free from the minors or the waiver wire — the baseline WAR measures against. Zero WAR is replacement level: a player worth having around, but no better than the next man up on the Triple-A shuttle.",
+    "example": "Two WAR is a solid everyday player, five is an All-Star season, and eight or more is MVP territory — all measured up from replacement level.",
+    "formula": "How it is set: replacement level is priced at about 20 runs per 600 plate appearances below league average, so WAR credits a player for the runs he adds above that freely available baseline, converted at roughly ten runs to a win."
+  },
+  "uzr": {
+    "abbr": "UZR",
+    "name": "Ultimate Zone Rating",
+    "full": "A fielding metric used in FanGraphs WAR",
+    "def": "Ultimate Zone Rating: a fielding metric used in FanGraphs WAR. It grades a fielder's range, arm and error avoidance against the average fielder at his position and converts the difference into runs.",
+    "example": "FanGraphs builds the fielding side of fWAR on UZR; Baseball-Reference builds bWAR on Defensive Runs Saved instead.",
+    "formula": "How it is built: the field is divided into zones, and for each ball hit into a fielder's zones UZR compares how often he turns it into an out, and how often he errs, with the league rate for balls of that speed and type, then prices the difference in runs. It is a play-by-play accounting summed over the season; there is no single closed-form formula."
+  },
+  "positional-adjustment": {
+    "abbr": "",
+    "name": "Positional Adjustment",
+    "full": "WAR's credit for playing a hard-to-fill position",
+    "def": "WAR credits players at hard-to-fill positions (shortstop, catcher) more than players at easier ones (first base, DH) for the same bat, because the bat is scarcer at the hard positions: the average shortstop hits less than the average first baseman, so the same hitting line is worth more at short.",
+    "example": "That is why JJ Wetherholt, a second baseman with a 102 OPS+, finished ahead of Sal Stewart, a first baseman and DH with a 117 OPS+, in WAR.",
+    "formula": "How it is calculated: a fixed run value per 162 games at each position, scaled to playing time — roughly +12.5 runs for a catcher, +7.5 for a shortstop, +2.5 for second base, third base and center field, −7.5 for left and right field, −12.5 for first base and −17.5 for DH — added into WAR before runs become wins."
+  },
+  "nlcs": {
+    "abbr": "NLCS",
+    "name": "National League Championship Series",
+    "full": "The round before the World Series",
+    "def": "National League Championship Series: the round before the World Series. The league's two remaining teams play for the pennant and the National League's place in the World Series.",
+    "example": "The Mets swept the Atlanta Braves in the first NLCS in 1969, scoring 27 runs in three games."
+  },
+  "pennant": {
+    "abbr": "",
+    "name": "Pennant",
+    "full": "The league championship",
+    "def": "The league championship. Winning the pennant means winning the league and reaching the World Series.",
+    "example": "Gil Hodges had a pitching staff that could win a pennant in 1969 — and it did."
+  },
+  "cy-young-award": {
+    "abbr": "",
+    "name": "Cy Young Award",
+    "full": "Given each year to the best pitcher in each league",
+    "def": "Given each year to the best pitcher in each league, as voted by the Baseball Writers' Association of America. It is the pitching counterpart to the Most Valuable Player award.",
+    "example": "Tom Seaver won the Cy Young Award in 1969 after going 25-7 with a 2.21 ERA."
+  },
+  "perfect-game": {
+    "abbr": "",
+    "name": "Perfect Game",
+    "full": "Twenty-seven up, twenty-seven down",
+    "def": "Twenty-seven up, twenty-seven down: no batter reaches base — no hit, no walk, no error — for a full game. It is rarer than a no-hitter, which allows walks and errors.",
+    "example": "Seaver retired the first 25 Cubs on July 9, 1969, before Jimmy Qualls singled — two outs short of a perfect game."
+  },
+  "luxury-tax": {
+    "abbr": "CBT",
+    "name": "Luxury Tax",
+    "full": "The competitive balance tax on payroll above a set threshold",
+    "def": "The competitive balance tax: teams over the payroll threshold pay a tax on every dollar above it, and repeat offenders pay the highest rate. It is the same system listed in this glossary as the CBT — baseball's soft spending limit instead of a hard cap.",
+    "example": "Because the Mets sit in the top tier of the luxury tax, Goldschmidt's $8 million salary costs $16.8 million once the 110 percent tax is counted.",
+    "formula": "How it is calculated: Tax = payroll above the threshold × the team's tax rate. The rate starts at 20 percent of the overage for a first-time offender and climbs with repeat offenses and larger overages, up to 110 percent for a top-tier repeat spender."
+  },
+  "non-tender": {
+    "abbr": "",
+    "name": "Non-Tender",
+    "full": "Declining to offer an arbitration-eligible player a contract",
+    "def": "When a team declines to offer a contract to an arbitration-eligible player, making him a free agent. The tender deadline each winter forces a decision on every arbitration-eligible player the club is not sure it wants to pay.",
+    "example": "Mark Vientos, out of options, is a non-tender candidate — the kind of roster math that says the front office has already moved on."
+  },
+  "grapefruit-league": {
+    "abbr": "",
+    "name": "Grapefruit League",
+    "full": "Florida spring training",
+    "def": "The group of teams that play spring training games in Florida. The other half of baseball trains in Arizona, in the Cactus League.",
+    "example": "The Mets open Grapefruit League play at Clover Park in Port St. Lucie on February 19, 2027 — if the lockout lets them."
+  },
+  "free-agent-compensation-draft": {
+    "abbr": "",
+    "name": "Free-Agent Compensation Draft",
+    "full": "The old system for replacing a lost free agent",
+    "def": "The old system where a team that lost a free agent could pick a player off another club's roster as compensation. Clubs protected most of their players; anyone left unprotected could be taken.",
+    "example": "After the 1983 season the Mets left Tom Seaver unprotected, and the Chicago White Sox took him."
+  },
+  "drop-and-drive": {
+    "abbr": "",
+    "name": "Drop and Drive",
+    "full": "Tom Seaver's pitching motion",
+    "def": "Tom Seaver's pitching motion: he dropped low off the mound and drove toward the plate off his back leg, finishing low with his right knee scraping the dirt.",
+    "example": "Seaver's statue outside Citi Field freezes him in the drop-and-drive, right knee low to the dirt."
+  },
+  "slot-value": {
+    "abbr": "",
+    "name": "Slot Value",
+    "full": "The assigned bonus figure for a draft pick",
+    "def": "The assigned signing-bonus amount for a draft pick's position; teams can spend up to that figure without penalty. Paying over slot means finding the money elsewhere in the draft pool.",
+    "example": "Carson Wiggins, taken 27th overall in 2026, signed for the full $3,466,500 slot value."
+  },
+  "double-a-triple-a": {
+    "abbr": "AA / AAA",
+    "name": "Double-A / Triple-A",
+    "full": "The two highest minor-league levels",
+    "def": "The two highest levels of the minor leagues; Triple-A (Syracuse) is the last stop before the majors. Double-A (Binghamton, for the Mets) sits one rung below it.",
+    "example": "Jefferson Rojas split 2026 between Double-A and Triple-A and finished the year at Syracuse, one step from Queens."
+  },
+  "out-of-options": {
+    "abbr": "",
+    "name": "Out of Options",
+    "full": "No minor-league options left",
+    "def": "A player who can't be sent to the minors without first passing through waivers. Once a player's option years are used up, keeping him means keeping him in the majors — or risking losing him to another club on waivers.",
+    "example": "A player who is out of options so often makes an Opening Day roster, because sending him down risks losing him for nothing."
+  },
+  "xfip": {
+    "abbr": "xFIP",
+    "name": "Expected Fielding Independent Pitching",
+    "full": "FIP with the home-run rate set to league average",
+    "def": "FIP with the home-run rate set to league average, for when a pitcher gave up a fluky number of homers.",
+    "example": "Edwin Díaz posted a 3.07 xFIP in 2019, the season his ERA was 5.59.",
+    "formula": "xFIP = [ (13 × (fly balls × league-average HR/FB rate) + 3 × (BB + HBP) − 2 × K) ÷ IP ] + FIP constant — the FIP formula with expected home runs in place of actual ones."
+  },
+  "strand-rate": {
+    "abbr": "LOB%",
+    "name": "Strand Rate",
+    "full": "The share of baserunners a pitcher leaves on base",
+    "def": "The share of baserunners a pitcher leaves on base; around 72% is normal.",
+    "example": "A pitcher stranding far more or far fewer runners than usual is usually due for his ERA to move toward his FIP.",
+    "formula": "Strand rate (LOB%) = (H + BB + HBP − R) ÷ (H + BB + HBP − 1.4 × HR)."
+  },
+  "woba": {
+    "abbr": "wOBA",
+    "name": "Weighted On-Base Average",
+    "full": "What a hitter actually produced, weighted by value",
+    "def": "What a hitter actually produced, with each kind of hit weighted by how much it’s worth.",
+    "example": "Hitters put up a .344 wOBA against Edwin Díaz in 2019.",
+    "formula": "wOBA = (0.69×uBB + 0.72×HBP + 0.89×1B + 1.27×2B + 1.62×3B + 2.10×HR) ÷ (AB + BB − IBB + SF + HBP) — weights vary slightly by season."
+  },
+  "xwoba": {
+    "abbr": "xwOBA",
+    "name": "Expected Weighted On-Base Average",
+    "full": "What a hitter should have produced from his contact",
+    "def": "What a hitter should have produced, judged only by how hard he hit the ball and at what angle.",
+    "example": "Francisco Lindor’s .331 xwOBA in 2026 sat above his .322 wOBA — the contact was better than the results.",
+    "formula": "Each batted ball is assigned the wOBA value that balls hit at the same exit velocity and launch angle produced across the league; xwOBA averages those values over the hitter’s batted balls (with strikeouts and walks counted at their wOBA values)."
+  },
+  "hard-hit-rate": {
+    "abbr": "",
+    "name": "Hard-Hit Rate",
+    "full": "The share of batted balls hit at 95 mph or harder",
+    "def": "The share of batted balls hit at 95 mph or harder.",
+    "example": "Francisco Lindor’s 49.5% hard-hit rate in 2026 ranked in the 90th percentile, even as he hit .225.",
+    "formula": "Hard-hit rate = batted balls with an exit velocity of 95 mph or more ÷ all batted balls."
+  },
+  "fielding-percentage": {
+    "abbr": "",
+    "name": "Fielding Percentage",
+    "full": "Putouts and assists divided by total chances",
+    "def": "Putouts and assists divided by total chances; it only counts plays a fielder reached.",
+    "example": "Juan Lagares fielded .984 in 2014 — a number that said nothing about the 28 runs he saved.",
+    "formula": "Fielding percentage = (putouts + assists) ÷ (putouts + assists + errors)."
+  },
+  "xera": {
+    "abbr": "xERA",
+    "name": "Expected ERA",
+    "full": "Expected ERA from the quality of contact allowed",
+    "def": "Expected ERA, built from the quality of contact a pitcher allowed rather than the runs that scored.",
+    "example": "Devin Williams posted a 3.22 xERA in 2026 against a 4.43 ERA.",
+    "formula": "xERA converts a pitcher’s xwOBA allowed — what the contact against him should have produced, from exit velocity and launch angle — onto the ERA scale."
+  },
+  "hr-fb-rate": {
+    "abbr": "HR/FB",
+    "name": "Home-Run-to-Fly-Ball Rate",
+    "full": "The share of fly balls that leave the park",
+    "def": "The share of fly balls that leave the park.",
+    "example": "Edwin Díaz allowed home runs on 26.8% of fly balls in 2019, the third-highest rate in the majors.",
+    "formula": "HR/FB rate = home runs ÷ fly balls."
+  },
+  "regression": {
+    "abbr": "",
+    "name": "Regression",
+    "full": "A number drifting back toward its normal range",
+    "def": "A number drifting back toward its normal range after a stretch of good or bad luck.",
+    "example": "A .363 second-half BABIP, like Amed Rosario’s in 2019, is a number waiting to regress."
+  },
+  "disclaimer-of-interest": {
+    "abbr": "",
+    "name": "Disclaimer of Interest",
+    "full": "The union giving up its bargaining role",
+    "def": "When a union gives up its role as the players' bargaining representative so players can sue under antitrust law.",
+    "example": "MLB sued in federal court in Manhattan to block the union from disclaiming interest during the current lockout."
+  },
+  "pre-arbitration-bonus-pool": {
+    "abbr": "",
+    "name": "Pre-Arbitration Bonus Pool",
+    "full": "Performance money for the best young players",
+    "def": "A pot of money split among the best young players who have not reached arbitration yet, based on performance.",
+    "example": "The owners' letter offered a 30 percent bump to the pre-arbitration bonus pool — conditioned on a salary cap."
+  },
+  "escrow": {
+    "abbr": "",
+    "name": "Escrow",
+    "full": "Salary money held back until revenue is counted",
+    "def": "Money held back from player salaries during the season and paid out later depending on revenue.",
+    "example": "In capped leagues, part of each paycheck sits in escrow until the season's revenue is counted."
+  },
+  "tommy-john-surgery": {
+    "abbr": "",
+    "name": "Tommy John Surgery",
+    "full": "Elbow surgery that rebuilds the throwing ligament",
+    "def": "Elbow surgery that rebuilds a pitcher's throwing ligament, usually costing a year or more.",
+    "example": "Christian Scott missed a year and a half after Tommy John surgery and an internal brace procedure in September 2024."
+  },
+  "roberto-clemente-award": {
+    "abbr": "",
+    "name": "Roberto Clemente Award",
+    "full": "For character, community work, and philanthropy",
+    "def": "Given every year to the player who best represents baseball through character, community work, and philanthropy.",
+    "example": "Francisco Lindor won the Roberto Clemente Award in 2026, the fifth Met to receive it."
+  },
+  "gold-glove": {
+    "abbr": "",
+    "name": "Gold Glove",
+    "full": "The yearly award for the best fielder at each position",
+    "def": "The yearly award for the best fielder at each position.",
+    "example": "Nolan McLean won a Gold Glove in 2026; Francisco Lindor has won two."
+  }
+}
