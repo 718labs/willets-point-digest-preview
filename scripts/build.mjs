@@ -232,6 +232,8 @@ function buildGlossary() {
 function buildAbout() {
   let about = fs.readFileSync(path.join(root, 'content/about.html'), 'utf8');
   about = about
+    .replace('<div id="aboutView" hidden>', '<div id="aboutView">')
+    .replace(/<div class="back-bar"[\s\S]*?<\/div>\s*$/, '')
     .replaceAll('href="#/today"', `href="${url('/')}"`)
     .replaceAll('href="#/archive"', `href="${url('/archive/')}"`)
     .replaceAll('href="#/glossary"', `href="${url('/glossary/')}"`)
