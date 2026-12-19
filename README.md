@@ -9,3 +9,15 @@ BASE_PATH=/willets-point-digest node scripts/build.mjs
 ```
 
 Post sources live in `content/posts/`, glossary data in `data/glossary.json`, and generated output in `dist/`.
+
+## Style lint
+
+Every draft is checked against the AI-tell caps (em dashes ≤3/post, banned
+tics zero, paragraphs ≤90 words, actually/exactly/just ≤8/post, colon setups
+≤3/post) before publishing:
+
+```sh
+node scripts/style-lint.mjs            # all posts, warnings only
+node scripts/style-lint.mjs --strict   # exit 1 if any post is over cap
+node scripts/style-lint.mjs content/posts/<file>.html
+```
