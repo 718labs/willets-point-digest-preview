@@ -916,5 +916,12 @@
     "full": "A costumed character who represents a team",
     "def": "A costumed character who represents a team at games, leading cheers, posing for photos and working the crowd between innings. Mr. Met, who debuted live at Shea Stadium in 1964, is believed to be Major League Baseball's first costumed mascot.",
     "example": "Mr. and Mrs. Met are both in the Mascot Hall of Fame."
+  },
+  "ten-and-five-rights": {
+    "abbr": "",
+    "name": "Ten-and-five rights",
+    "full": "A veteran's right to veto a trade",
+    "def": "A player with at least ten years of major league service, the last five with the same team, can veto any trade. It is calculated from service time: ten years total in the majors and five straight with his current club, and the veto right attaches automatically.",
+    "example": "Gary Carter held ten-and-five rights with Montreal in December 1984, so the Expos could not trade him to the Mets without his consent."
   }
 }
