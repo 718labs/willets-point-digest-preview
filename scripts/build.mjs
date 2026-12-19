@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const basePath = process.env.BASE_PATH || '/willets-point-digest';
-const siteUrl = 'https://flushingledger.github.io';
+const siteUrl = 'https://718labs.github.io';
 const categories = {
   news: { label: 'News', desc: 'What happened, as it happened — signings, the lockout, and the moves that change the roster.' },
   stories: { label: 'Stories', desc: 'Features and history — the people, the seasons, and the moments behind the headlines.' },
@@ -26,7 +26,7 @@ function readPosts() {
     const match = raw.match(/^<!--\n([\s\S]*?)\n-->\n([\s\S]*)$/);
     if (!match) throw new Error(`Missing JSON front matter in ${file}`);
     return { ...JSON.parse(match[1]), body: match[2].trim(), file };
-  }).sort((a, b) => a.order - b.order);
+  }).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order);
 }
 
 const glossary = JSON.parse(fs.readFileSync(path.join(root, 'data/glossary.json'), 'utf8'));
