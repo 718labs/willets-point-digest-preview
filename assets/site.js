@@ -4,13 +4,18 @@
 
   // Freshness check: if this page came from a stale cache and a newer edition
   // has been published, reload once to pick it up. No hard refresh needed.
-  if (window.WPD_BUILD && !sessionStorage.getItem('wpd-fresh-' + window.WPD_BUILD)) {
-    fetch(base + '/version.json', { cache: 'no-store' })
+  if (window.WPD_BUILD) {
+    fetch(base + '/version.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { return r.json(); })
       .then(function (v) {
-        if (v && v.build && v.build !== window.WPD_BUILD) {
-          sessionStorage.setItem('wpd-fresh-' + window.WPD_BUILD, '1');
-          window.location.reload();
+        if (v && v.build && v.build !== window.WPD_BUILD &&
+            !sessionStorage.getItem('wpd-fresh-' + v.build)) {
+          sessionStorage.setItem('wpd-fresh-' + v.build, '1');
+          // Plain reload() can serve the same cached HTML on iOS Safari;
+          // navigate to a cache-busted URL to force a fresh fetch.
+          var u = new URL(window.location.href);
+          u.searchParams.set('v', v.build);
+          window.location.replace(u.toString());
         }
       })
       .catch(function () {});
