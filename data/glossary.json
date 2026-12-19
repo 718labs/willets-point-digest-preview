@@ -888,5 +888,33 @@
     "full": "The yearly award for the best fielder at each position",
     "def": "The yearly award for the best fielder at each position.",
     "example": "Nolan McLean won a Gold Glove in 2026; Francisco Lindor has won two."
+  },
+  "line-drive-rate": {
+    "abbr": "",
+    "name": "Line-Drive Rate",
+    "full": "Share of batted balls hit on a line",
+    "def": "The share of a hitter's batted balls classified as line drives, the trajectory most likely to become a hit. It is calculated by dividing line drives by total batted balls.",
+    "example": "Mitch Voit's 27 percent line-drive rate led the Mets' farm system."
+  },
+  "international-signing-period": {
+    "abbr": "",
+    "name": "International Signing Period",
+    "full": "The annual window for signing amateur players from outside the United States, Canada and Puerto Rico",
+    "def": "The window each year, normally opening Jan. 15, when clubs can sign amateur players from outside the United States, Canada and Puerto Rico, spending from a capped bonus pool rather than an open market. It is set by the CBA, which is why the 2026 lockout puts the Jan. 15, 2027 opening in doubt.",
+    "example": "Many international players reach verbal agreements long before the signing period formally opens."
+  },
+  "batters-eye": {
+    "abbr": "",
+    "name": "Batter's Eye",
+    "full": "The dark background beyond center field",
+    "def": "The dark, empty area beyond center field that gives the hitter a clean background to pick up the ball. Nothing can sit in it during play, which is why the Home Run Apple has to hide until a Mets homer calls it up.",
+    "example": "The Apple rises from behind the batter’s eye at Citi Field."
+  },
+  "mascot": {
+    "abbr": "",
+    "name": "Mascot",
+    "full": "A costumed character who represents a team",
+    "def": "A costumed character who represents a team at games, leading cheers, posing for photos and working the crowd between innings. Mr. Met, who debuted live at Shea Stadium in 1964, is believed to be Major League Baseball's first costumed mascot.",
+    "example": "Mr. and Mrs. Met are both in the Mascot Hall of Fame."
   }
 }

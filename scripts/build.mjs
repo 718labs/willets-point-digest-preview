@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -30,6 +31,14 @@ function readPosts() {
 
 const glossary = JSON.parse(fs.readFileSync(path.join(root, 'data/glossary.json'), 'utf8'));
 const posts = readPosts();
+// Cache-busting build id: changes whenever posts or assets change, so readers
+// never need a hard refresh to see a new edition.
+const buildId = crypto.createHash('sha256')
+  .update(posts.map((p) => `${p.slug}:${p.date}:${p.time}`).join('|'))
+  .update(fs.readFileSync(path.join(root, 'assets/site.css')))
+  .update(fs.readFileSync(path.join(root, 'assets/site.js')))
+  .update(fs.readFileSync(path.join(root, 'assets/schedule.js')))
+  .digest('hex').slice(0, 12);
 
 function validate() {
   const errors = [];
@@ -59,6 +68,8 @@ function layout({ title, description, canonicalPath, body, usedTerms = [] }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#002d72">
+<link rel="icon" type="image/svg+xml" href="${url('/assets/favicon.svg')}?v=${buildId}">
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${siteUrl}${url(canonicalPath)}">
 <link rel="alternate" type="application/rss+xml" title="Willets Point Digest — RSS Feed" href="${url('/assets/feed.xml')}">
@@ -70,7 +81,7 @@ function layout({ title, description, canonicalPath, body, usedTerms = [] }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${url('/assets/site.css')}">
+<link rel="stylesheet" href="${url('/assets/site.css')}?v=${buildId}">
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -119,9 +130,9 @@ ${body}
   </div>
 </div>
 <button type="button" class="top-btn" id="topBtn">Back to top &uarr;</button>
-<script>window.WPD_GLOSSARY=${JSON.stringify(termData)};window.WPD_BASE=${JSON.stringify(basePath)};</script>
-<script src="${url('/assets/site.js')}" defer></script>
-<script src="${url('/assets/schedule.js')}" defer></script>
+<script>window.WPD_GLOSSARY=${JSON.stringify(termData)};window.WPD_BASE=${JSON.stringify(basePath)};window.WPD_BUILD=${JSON.stringify(buildId)};</script>
+<script src="${url('/assets/site.js')}?v=${buildId}" defer></script>
+<script src="${url('/assets/schedule.js')}?v=${buildId}" defer></script>
 </body>
 </html>`;
 }
@@ -291,6 +302,7 @@ validate();
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(root, 'assets/site.css'), path.join(dist, 'assets/site.css'));
+fs.copyFileSync(path.join(root, 'assets/favicon.svg'), path.join(dist, 'assets/favicon.svg'));
 fs.copyFileSync(path.join(root, 'assets/site.js'), path.join(dist, 'assets/site.js'));
 fs.copyFileSync(path.join(root, 'assets/schedule.js'), path.join(dist, 'assets/schedule.js'));
 buildHome();
@@ -299,6 +311,7 @@ buildArchiveAndCategories();
 buildGlossary();
 buildAbout();
 buildFeedAndIndexes();
+fs.writeFileSync(path.join(dist, 'version.json'), JSON.stringify({ build: buildId, posts: posts.length, newest: posts[0].slug }));
 console.log(`Built ${posts.length} posts, ${Object.keys(glossary).length} glossary terms.`);
 console.log(`Homepage: ${fs.statSync(path.join(dist, 'index.html')).size} bytes`);
 console.log(`Newest post: ${fs.statSync(path.join(dist, 'posts', posts[0].slug, 'index.html')).size} bytes`);

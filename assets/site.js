@@ -2,6 +2,20 @@
   var base = window.WPD_BASE || '';
   var glossary = window.WPD_GLOSSARY || {};
 
+  // Freshness check: if this page came from a stale cache and a newer edition
+  // has been published, reload once to pick it up. No hard refresh needed.
+  if (window.WPD_BUILD && !sessionStorage.getItem('wpd-fresh-' + window.WPD_BUILD)) {
+    fetch(base + '/version.json', { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (v) {
+        if (v && v.build && v.build !== window.WPD_BUILD) {
+          sessionStorage.setItem('wpd-fresh-' + window.WPD_BUILD, '1');
+          window.location.reload();
+        }
+      })
+      .catch(function () {});
+  }
+
   if (window.location.hash && window.location.pathname.replace(/\/$/, '') === base.replace(/\/$/, '')) {
     var hash = decodeURIComponent(window.location.hash.slice(1));
     var routes = {
