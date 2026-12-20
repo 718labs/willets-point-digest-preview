@@ -923,5 +923,19 @@
     "full": "A veteran's right to veto a trade",
     "def": "A player with at least ten years of major league service, the last five with the same team, can veto any trade. It is calculated from service time: ten years total in the majors and five straight with his current club, and the veto right attaches automatically.",
     "example": "Gary Carter held ten-and-five rights with Montreal in December 1984, so the Expos could not trade him to the Mets without his consent."
+  },
+  "fourth-outfielder": {
+    "abbr": "",
+    "name": "Fourth Outfielder",
+    "full": "The first backup outfielder",
+    "def": "The first backup behind the three starting outfielders, usually valued for defense, speed or a platoon bat rather than everyday hitting. It is a roster role, not a formal position, so it is assigned by the manager rather than calculated.",
+    "example": "Cristian Pache is competing for the Mets' fourth outfielder job, where his glove fits and his bat is the question."
+  },
+  "super-utility-player": {
+    "abbr": "",
+    "name": "Super-Utility Player",
+    "full": "A backup who covers many positions",
+    "def": "A player who moves among several positions, infield and outfield, so the manager can cover injuries and platoons without a roster move. It is a role assigned by usage, measured by games and innings at each position rather than by a formula.",
+    "example": "Brett Baty has been developed as a super-utility player, covering second base, third base and the outfield corners."
   }
 }
