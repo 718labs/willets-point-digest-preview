@@ -9,6 +9,14 @@ metrics + rhetorical-move families, extending the existing lint) was approved
 by Akito and built December 20, 2026. Layers 3–4 remain proposed. The lint is
 live and mandatory.
 
+**One-week trial (Akito, December 20, 2026):** Phase 1 runs on the three
+staged daily drafts before the alert to Akito, December 21–27, 2026. Clear
+tics get fixed minimally; the flag and cluster summary goes in the staged
+package and the alert for Akito's rulings, logged with those rulings in
+`~/workspace/goals/the-7-train-mets-blog/hidden_files/ai-speak-trial-log.md`.
+Phase 2 decision date: **December 27, 2026**, based on the week's flags and
+rulings. No Phase 2 build before that decision.
+
 ## Worked example: the sentence that exposed the limit
 
 On December 20, 2026, a published article contained this sentence:
