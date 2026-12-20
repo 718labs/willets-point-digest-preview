@@ -13,7 +13,7 @@ Post sources live in `content/posts/`, glossary data in `data/glossary.json`, an
 ## Documentation
 
 - [docs/WRITING-PROCESS.md](docs/WRITING-PROCESS.md) — how the blog is written and published, end to end.
-- [docs/AI-SPEAK-ENGINE.md](docs/AI-SPEAK-ENGINE.md) — the style lint and the planned engine for reducing AI speak.
+- [docs/AI-SPEAK-ENGINE.md](docs/AI-SPEAK-ENGINE.md) — the style lint and AI-speak engine (Phase 1 built Dec 20, 2026) for reducing AI speak.
 
 ## Style lint
 
@@ -22,7 +22,9 @@ tics zero, paragraphs ≤90 words, actually/exactly/just ≤8/post, colon setups
 ≤3/post) before publishing:
 
 ```sh
-node scripts/style-lint.mjs            # all posts, warnings only
-node scripts/style-lint.mjs --strict   # exit 1 if any post is over cap
+node scripts/style-lint.mjs            # all posts, flag-only warn mode
+node scripts/style-lint.mjs --strict   # exit 1 on any warning or flag
+node scripts/style-lint.mjs --json     # machine-readable report
 node scripts/style-lint.mjs content/posts/<file>.html
+node --test scripts/style-lint.test.mjs
 ```
