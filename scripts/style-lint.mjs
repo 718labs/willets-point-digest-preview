@@ -28,6 +28,7 @@ export const BANNED_TICS = [
   [/wearing a costume|wearing [^.,;]{0,30}['’]s (clothes|suit|uniform|hat)|in disguise|dressed as|trench ?coat|wearing (a|the) [^.,;]{0,20}(costume|clothes)\b/gi, 'costume-metaphor family'],
   [/\bdelve[sd]?\b|\btapestry\b|\bpivotal\b|\bcrucial\b|\brobust\b|\bunderscore[sd]?\b|\btestament\b|\bshowcas\w+\b|\bseamless\b|\bfurthermore\b|\bmoreover\b/gi, 'AI vocabulary'],
   [/in today'?s (world|game|baseball)|\bit'?s worth noting\b|when it comes to|make no mistake|in conclusion/gi, 'stock transition'],
+  [/worth (naming|saying plainly|stating plainly)|let'?s be honest|to be honest|in all honesty|plainly put|simply put/gi, 'announced-honesty family'],
 ];
 
 export function stripPost(raw) {
