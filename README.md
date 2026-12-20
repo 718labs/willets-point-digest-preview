@@ -10,6 +10,11 @@ BASE_PATH=/willets-point-digest node scripts/build.mjs
 
 Post sources live in `content/posts/`, glossary data in `data/glossary.json`, and generated output in `dist/`.
 
+## Documentation
+
+- [docs/WRITING-PROCESS.md](docs/WRITING-PROCESS.md) — how the blog is written and published, end to end.
+- [docs/AI-SPEAK-ENGINE.md](docs/AI-SPEAK-ENGINE.md) — the style lint and the planned engine for reducing AI speak.
+
 ## Style lint
 
 Every draft is checked against the AI-tell caps (em dashes ≤3/post, banned
