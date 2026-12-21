@@ -937,5 +937,19 @@
     "full": "A backup who covers many positions",
     "def": "A player who moves among several positions, infield and outfield, so the manager can cover injuries and platoons without a roster move. It is a role assigned by usage, measured by games and innings at each position rather than by a formula.",
     "example": "Brett Baty has been developed as a super-utility player, covering second base, third base and the outfield corners."
+  },
+  "naming-rights": {
+    "abbr": "",
+    "name": "Naming Rights",
+    "full": "The right to put a company name on the building",
+    "def": "The right, sold by a team or venue owner to a company, to put that company's name on the building for a set term in exchange for an annual fee. The fee is negotiated rather than calculated, and deals usually bundle signage, advertising and hospitality with the name itself.",
+    "example": "Citi pays about $20 million a year for the naming rights to Citi Field through 2028."
+  },
+  "retired-number": {
+    "abbr": "",
+    "name": "Retired Number",
+    "full": "A uniform number taken out of circulation to honor a figure",
+    "def": "A uniform number a team takes out of circulation to honor a player, manager or other figure, so no future Met wears it. The honor is decided by the club rather than calculated, and the number is usually displayed in the ballpark.",
+    "example": "Carlos Beltran's No. 15 became the Mets' eleventh retired number in September 2026."
   }
 }
