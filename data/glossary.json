@@ -951,5 +951,19 @@
     "full": "A uniform number taken out of circulation to honor a figure",
     "def": "A uniform number a team takes out of circulation to honor a player, manager or other figure, so no future Met wears it. The honor is decided by the club rather than calculated, and the number is usually displayed in the ballpark.",
     "example": "Carlos Beltran's No. 15 became the Mets' eleventh retired number in September 2026."
+  },
+  "cycle": {
+    "abbr": "",
+    "name": "Cycle",
+    "full": "A single, double, triple and home run in one game",
+    "def": "Hitting for the cycle means collecting a single, a double, a triple and a home run in the same game, in any order. It is recorded from the box score rather than calculated, and a natural cycle means getting the four hits in that exact order.",
+    "example": "Mike Phillips hit for the cycle at Wrigley Field on June 25, 1976, the third Met to do it."
+  },
+  "rotunda": {
+    "abbr": "",
+    "name": "Rotunda",
+    "full": "A round entrance hall, usually under a domed or arched ceiling",
+    "def": "A round room, usually with a domed or high arched ceiling, used as an entrance hall. It is an architectural term rather than a calculated one; the Jackie Robinson Rotunda at Citi Field has a 160-foot-diameter floor and 70-foot archways.",
+    "example": "Fans entering Citi Field through the main gate pass through the Jackie Robinson Rotunda."
   }
 }

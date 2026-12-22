@@ -1,0 +1,67 @@
+<!--
+{
+  "id": "post-77",
+  "title": "FIP trusts four outcomes and ignores the rest",
+  "slug": "fip-trusts-four-outcomes-and-ignores-the-rest",
+  "date": "2026-12-22",
+  "displayDate": "December 22, 2026",
+  "time": "11:10 AM ET",
+  "category": "analysis",
+  "beat": "Analysis",
+  "excerpt": "Fielding Independent Pitching grades a pitcher on strikeouts, walks, hit batters and home runs, and throws out everything that happens on a ball in play. Jacob deGrom's 2018 season shows what it catches. Nolan McLean's 2026 season shows what it argues about.",
+  "sources": [
+    "FanGraphs Sabermetrics Library, FIP entry (definition, formula FIP = ((13*HR)+(3*(BB+HBP))-(2*K))/IP + constant, constant generally around 3.10 and set so league FIP equals league ERA, weights based on relative run values, FanGraphs pitcher WAR based on FIP, FIP not league or park adjusted, FIP- offered instead)",
+    "FanGraphs Guts constants as reported December 2026 (2026 constant 3.100, 2025 3.135, 2024 3.166, 2023 3.255, league ERA and FIP both about 4.17 to 4.18 in 2026)",
+    "Metsmerized, November 2018 (deGrom 10-9, 1.70 ERA, 269 strikeouts, 46 walks, 10 home runs, 0.91 WHIP, 1.99 FIP, 2.60 xFIP, 8.8 fWAR, 217 innings, 32 starts, 5.85 strikeout-to-walk ratio)",
+    "RotoProspects, November 29, 2026 (McLean 12-10, 3.16 ERA, 1.17 WHIP, 194 strikeouts, 70 walks, 179.2 innings, 31 starts, 128 ERA+, 3.59 FIP, 3.61 xERA, .276 BABIP from MLBDB line, 17 home runs and 15 hit batters)",
+    "Voros McCracken DIPS history as summarized in reference reporting (1999 rec.sport.baseball post, 2001 Baseball Prospectus article, pitchers' ability to prevent hits on balls in play not stable season to season while strikeout and home run rates were steadier, Tom Tango deriving FIP)"
+  ],
+  "sourcesText": "FanGraphs Sabermetrics Library, FIP entry (definition, formula FIP = ((13*HR)+(3*(BB+HBP))-(2*K))/IP + constant, constant generally around 3.10 and set so league FIP equals league ERA, weights based on relative run values, FanGraphs pitcher WAR based on FIP, FIP not league or park adjusted, FIP- offered instead); FanGraphs Guts constants as reported December 2026 (2026 constant 3.100, 2025 3.135, 2024 3.166, 2023 3.255, league ERA and FIP both about 4.17 to 4.18 in 2026); Metsmerized, November 2018 (deGrom 10-9, 1.70 ERA, 269 strikeouts, 46 walks, 10 home runs, 0.91 WHIP, 1.99 FIP, 2.60 xFIP, 8.8 fWAR, 217 innings, 32 starts, 5.85 strikeout-to-walk ratio); RotoProspects, November 29, 2026 (McLean 12-10, 3.16 ERA, 1.17 WHIP, 194 strikeouts, 70 walks, 179.2 innings, 31 starts, 128 ERA+, 3.59 FIP, 3.61 xERA, .276 BABIP from MLBDB line, 17 home runs and 15 hit batters); Voros McCracken DIPS history as summarized in reference reporting (1999 rec.sport.baseball post, 2001 Baseball Prospectus article, pitchers' ability to prevent hits on balls in play not stable season to season while strikeout and home run rates were steadier, Tom Tango deriving FIP)",
+  "factCheck": "deGrom's 2018 FIP is listed as 1.98 by some sources and 1.99 by others, a rounding difference; the formula with the 2018 constant of 3.160 gives 1.985. McLean's 3.59 FIP is reproduced from his 17 home runs, 70 walks, 15 hit batters, 194 strikeouts and 179 2/3 innings with the 2026 constant of 3.100. Innings are written in baseball notation, so 179.2 means 179 and two-thirds.",
+  "order": 0
+}
+-->
+<p>Jacob deGrom went 10-9 in 2018. Read that record cold and you'd guess he was a decent starter on a bad team. He was the best pitcher in baseball.</p>
+<p>His full line tells the real story. Thirty-two starts, 217 innings, a 1.70 <button type="button" class="term" data-term="era">ERA</button>, 269 strikeouts against 46 walks, 10 home runs allowed, a 0.91 WHIP. Hitters managed a .196 average against him. He won the Cy Young Award in a walk.</p>
+<p>Next to that ERA sat another number, 1.99. That's his <button type="button" class="term" data-term="fip">FIP</button>, Fielding Independent Pitching. Two numbers, both on the ERA scale, both saying deGrom was untouchable. They get there by completely different roads.</p>
+<p>ERA counts earned runs. FIP counts four things and ignores everything else.</p>
+<h2>The four outcomes</h2>
+<p>FIP grades a pitcher only on strikeouts, walks, hit batters and home runs. Those are the plate appearances that end without a fielder touching the ball, home runs over the fence aside. A ground ball through the hole doesn't count. A line drive caught at the wall doesn't count. A bloop that drops in front of the left fielder doesn't count.</p>
+<p>The formula looks like algebra homework. It isn't hard once you see the parts.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Piece</th><th>Weight</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Home runs allowed</td><td>13 each</td><td>The most damaging outcome a pitcher can allow</td></tr>
+<tr><td>Walks plus hit batters</td><td>3 each</td><td>A free base, no chance for the defense</td></tr>
+<tr><td>Strikeouts</td><td>minus 2 each</td><td>An out the pitcher records by himself</td></tr>
+<tr><td>Divide by innings, add the constant</td><td>about 3.10</td><td>Puts the result on the ERA scale</td></tr>
+</tbody>
+</table></div>
+<p>Written out, it reads FIP equals (13 times home runs, plus 3 times walks and hit batters, minus 2 times strikeouts), divided by innings pitched, plus a constant.</p>
+<p>The weights come from run values. A home run is worth roughly four walks in run terms, and the 13-to-3 ratio reflects that. A strikeout is worth a bit more than an ordinary out, because nobody advances and nothing can go wrong.</p>
+<p>The constant does no baseball work at all. It exists so the answer looks like an ERA. Each year it is set so that league-average FIP equals league-average ERA. In 2026 the constant was 3.100, and league ERA and league FIP both landed around 4.17. A 3.50 FIP means the same thing a 3.50 ERA means. Good. A 2.50 means an ace.</p>
+<h2>Run deGrom through it</h2>
+<p>Take deGrom's 2018 inputs. Ten home runs times 13 is 130. Forty-six walks plus five hit batters is 51, times 3 is 153. Two hundred sixty-nine strikeouts times 2 is 538, subtracted.</p>
+<p>That gives 130 plus 153 minus 538, which is negative 255. Divide by 217 innings and you get negative 1.18. Add the 2018 constant of 3.160 and you land at 1.99.</p>
+<p>His ERA was 1.70, even better than his FIP. FIP is saying deGrom's own work, the strikeouts and the near-total absence of walks and homers, was worth about a 1.99 ERA with average defense and average luck behind him. The extra three-tenths came from balls in play breaking his way, good defense, good sequencing, or some mix.</p>
+<p>Either way, both numbers agree on the conclusion. That's the easy case.</p>
+<h2>Where the argument started</h2>
+<p>FIP descends from a claim that made people angry in 1999. Voros McCracken, writing on a Usenet group and then for Baseball Prospectus in 2001, argued that pitchers have far less control over hits on balls in play than everybody assumed.</p>
+<p>His evidence was stability. A pitcher's strikeout rate looks similar year to year. His walk rate and home run rate are fairly steady too. His batting average allowed on balls in play jumps around like a coin flip. If preventing hits on balls in play were a skill, it would show up every season. Mostly, it didn't.</p>
+<p>Tom Tango turned that idea into the simple formula above. FanGraphs built its pitcher <button type="button" class="term" data-term="war">WAR</button> on FIP, which is why a pitcher's FanGraphs WAR can look generous next to his ERA.</p>
+<p>The pushback never fully went away, and some of it is right. Pitchers do influence contact quality. A man who induces weak ground balls all year is doing something real, and FIP gives him no credit for it. Knuckleballers broke the model early. So did pitchers who live on pop-ups, which are nearly automatic outs that FIP treats the same as a 110 mph single.</p>
+<p>Statcast has since given analysts better tools for that argument, expected stats built from exit velocity and launch angle. FIP remains the quick version. Four inputs, one number, no tracking data required.</p>
+<h2>McLean, and the gap that matters</h2>
+<p>Nolan McLean's 2026 rookie season is the live Mets example. The line is strong by any measure. Thirty-one starts, 179 and two-thirds innings, 12-10 with a 3.16 ERA, 194 strikeouts, 70 walks, 17 home runs, a 1.17 WHIP and a .214 average against.</p>
+<p>His FIP was 3.59. Run the inputs and it checks out. Seventeen homers times 13 is 221. Seventy walks plus 15 hit batters is 85, times 3 is 255. One hundred ninety-four strikeouts times 2 is 388. The sum is 88, divided by 179 and two-thirds innings is 0.49, plus the 2026 constant of 3.100 gives 3.59.</p>
+<p>So which number is McLean? The 3.16 ERA says he prevented runs like a front-line starter. The 3.59 FIP says his strikeouts, walks and homers added up to something closer to a good No. 3, and that balls in play helped him. His <button type="button" class="term" data-term="babip">BABIP</button> against was .276, below the usual .290 to .300 range. Some of that is McLean's sinker doing its job. Some of it is fielders and fortune.</p>
+<p>FIP can't separate those two. That is the limit of the stat, and it belongs in any contract argument where the number gets quoted.</p>
+<p>What FIP does well is warn you. When a pitcher's ERA sits far below his FIP for half a season, history says the ERA usually drifts up toward the FIP, not the other way around. The reverse holds too. A pitcher with a 4.80 ERA and a 3.70 FIP has probably pitched better than his record, and some smart team will try to buy him cheap.</p>
+<p>Two cautions belong on every FIP conversation. First, it isn't adjusted for park or league. A pitcher working half his games in a big park gets a friendlier FIP, because fewer fly balls leave. FanGraphs offers FIP-minus for that adjustment, scaled so 100 is average. Second, small samples lie. FIP over 20 innings is mostly noise, because one bad outing with two homers wrecks the arithmetic.</p>
+<p>There's also <button type="button" class="term" data-term="xfip">xFIP</button>, which swaps actual home runs for expected ones based on fly balls. It answers a slightly different question. What if this pitcher's home run rate had been league average? Useful when a man gives up a freakish number of homers in April.</p>
+<h2>How to use it at the ballpark</h2>
+<p>Read ERA and FIP as a pair. When they agree, believe them. When they split by half a run or more, ask why. Check the BABIP. Check the strand rate, how often the pitcher escaped jams. Check the home run rate. One of those usually explains the gap, and most of them don't repeat.</p>
+<p>For McLean, the gap says 2027 will test him. If the walks come down from 70, the FIP drops fast, because every walk carries that weight of 3. If the BABIP drifts back toward .300 while the walks stay put, the ERA will climb toward 3.59 and people will call it a sophomore slump. It won't be a slump. It will be arithmetic catching up.</p>
+<p>deGrom never gave the arithmetic a chance. Two hundred sixty-nine strikeouts, 46 walks, 10 homers. Feed those into any formula you like. The answer comes out great.</p>
+<h2>Sources</h2>
+<p>FanGraphs Sabermetrics Library, FIP entry; FanGraphs Guts constants as reported in December 2026; Metsmerized, November 2018; RotoProspects, November 29, 2026; reference reporting on Voros McCracken's DIPS work and Tom Tango's FIP. Fact-check note: deGrom's 2018 FIP is listed as 1.98 by some sources and 1.99 by others, a rounding difference. The formula with the 2018 constant of 3.160 gives 1.985. McLean's 3.59 FIP is reproduced from his season inputs with the 2026 constant of 3.100. Innings use baseball notation, so 179.2 means 179 and two-thirds.</p>
