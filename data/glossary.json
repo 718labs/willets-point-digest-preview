@@ -965,5 +965,19 @@
     "full": "A round entrance hall, usually under a domed or arched ceiling",
     "def": "A round room, usually with a domed or high arched ceiling, used as an entrance hall. It is an architectural term rather than a calculated one; the Jackie Robinson Rotunda at Citi Field has a 160-foot-diameter floor and 70-foot archways.",
     "example": "Fans entering Citi Field through the main gate pass through the Jackie Robinson Rotunda."
+  },
+  "international-draft": {
+    "abbr": "",
+    "name": "International draft",
+    "full": "A proposed draft for amateur players outside the United States, Canada and Puerto Rico",
+    "def": "A proposed system that would replace the international signing period with a draft for amateur players outside the United States, Canada and Puerto Rico, assigning each player to one club instead of letting him choose among offers. It is a proposal in the current bargaining, not an existing system, so there is no formula or order to calculate yet.",
+    "example": "The paused signing period has left Mets-linked teenagers Euniel De La Cruz and Camilo Gutierrez waiting while the international draft is argued over."
+  },
+  "new-breed": {
+    "abbr": "",
+    "name": "New Breed",
+    "full": "The name sportswriters gave the first Mets fans in 1962 and 1963",
+    "def": "The name sportswriters gave the first Mets fans in 1962 and 1963, a younger, louder crowd that embraced a last-place expansion team with signs, banners and chants instead of waiting for a winner. The New Breed turned losing into an identity the franchise still carries.",
+    "example": "The New Breed was chanting \"Let's Go Mets\" at the Polo Grounds on May 4, 1963, with the Mets trailing San Francisco by 13 runs."
   }
 }
