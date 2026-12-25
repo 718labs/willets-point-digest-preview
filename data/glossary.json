@@ -979,5 +979,26 @@
     "full": "The name sportswriters gave the first Mets fans in 1962 and 1963",
     "def": "The name sportswriters gave the first Mets fans in 1962 and 1963, a younger, louder crowd that embraced a last-place expansion team with signs, banners and chants instead of waiting for a winner. The New Breed turned losing into an identity the franchise still carries.",
     "example": "The New Breed was chanting \"Let's Go Mets\" at the Polo Grounds on May 4, 1963, with the Mets trailing San Francisco by 13 runs."
+  },
+  "internal-brace": {
+    "abbr": "",
+    "name": "Internal brace",
+    "full": "A surgical repair that reinforces a torn elbow ligament with collagen-coated tape",
+    "def": "A surgical repair for a torn elbow ligament in which the ligament is reattached and reinforced with a collagen-coated tape, used as an alternative to full ligament replacement when the tear is in the right place. Recovery is generally shorter than replacement surgery, though the pitcher still misses many months.",
+    "example": "Carson Wiggins had an internal brace procedure as a freshman at Arkansas and had not pitched since early the previous year when the Mets drafted him 27th overall."
+  },
+  "k-korner": {
+    "abbr": "",
+    "name": "K Korner",
+    "full": "The Shea Stadium section where fans hung a placard for every Dwight Gooden strikeout",
+    "def": "The section of Shea Stadium where fans hung a placard for every Dwight Gooden strikeout in 1984 and 1985, one K per strikeout, until the row of letters became part of the ballpark. It was a fan ritual, not a statistic, and it turned a pitcher's strikeout total into something the whole crowd could count together.",
+    "example": "On September 12, 1984, the K Korner hung an oversized K for Gooden's 246th strikeout, the one that broke Herb Score's rookie record."
+  },
+  "ghost-fork": {
+    "abbr": "",
+    "name": "Ghost fork",
+    "full": "Kodai Senga's signature forkball, which drops late and hard near the plate",
+    "def": "Kodai Senga's signature pitch, a forkball gripped deep between the index and middle fingers so it leaves the hand looking like a fastball, then drops late and hard near the plate. Hitters swing over it because the drop comes after they have committed. Senga brought the pitch from Japan, where he developed it with the Fukuoka SoftBank Hawks, and it carried his 2023 rookie season with the Mets.",
+    "example": "Senga's ghost fork carried his 2023 rookie season with the Mets, when he pitched like an ace."
   }
 }
