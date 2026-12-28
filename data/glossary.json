@@ -1000,5 +1000,68 @@
     "full": "Kodai Senga's signature forkball, which drops late and hard near the plate",
     "def": "Kodai Senga's signature pitch, a forkball gripped deep between the index and middle fingers so it leaves the hand looking like a fastball, then drops late and hard near the plate. Hitters swing over it because the drop comes after they have committed. Senga brought the pitch from Japan, where he developed it with the Fukuoka SoftBank Hawks, and it carried his 2023 rookie season with the Mets.",
     "example": "Senga's ghost fork carried his 2023 rookie season with the Mets, when he pitched like an ace."
+  },
+  "cutter": {
+    "abbr": "",
+    "name": "Cutter",
+    "full": "A fastball variant that moves a few inches toward the glove side late",
+    "def": "A fastball variant gripped off-center so it moves a few inches toward the glove side late, sitting between a four-seamer and a slider in speed and break. Pitchers throw it to miss the sweet spot and jam opposite-handed hitters without needing full slider break.",
+    "example": "A.J. Minter threw his cutter 55.1 percent of the time in 2026, a career high."
+  },
+  "ponzi-scheme": {
+    "abbr": "",
+    "name": "Ponzi scheme",
+    "full": "A fraud where new investors' money pays fake returns to earlier investors",
+    "def": "A fraud where money from new investors pays fake returns to earlier investors, instead of coming from real investments. It collapses when too many people ask for their money back at once.",
+    "example": "Bernard Madoff's Ponzi scheme collapsed in December 2008, four months before Citi Field opened."
+  },
+  "clawback": {
+    "abbr": "",
+    "name": "Clawback",
+    "full": "A court effort to recover money withdrawn from a fraud for the victims",
+    "def": "A court effort to recover money someone withdrew from a fraud, so it can be returned to victims who lost more than they took out. In the Madoff case, the trustee sued investors who had withdrawn more than they put in, including the Mets' owners.",
+    "example": "The Madoff trustee's clawback suit against the Wilpons and Katzes settled in March 2012."
+  },
+  "surcharge": {
+    "abbr": "",
+    "name": "Surcharge",
+    "full": "An extra tax rate added on payroll far past the threshold",
+    "def": "An added percentage charged on the slice of tax payroll inside a higher band. Under the expired deal the surcharges were 12 percent from $20 million to $40 million over the threshold, 42.5 percent for a first-year payor or 45 percent for a repeat payor from $40 million to $60 million over, and 60 percent past $60 million over. How it is calculated: the surcharge rate is multiplied by the payroll dollars inside that band, then added to the base tax.",
+    "example": "Deep in the top surcharge band, an $8 million Met could carry $8.8 million in tax."
+  },
+  "cbt-payroll": {
+    "abbr": "CBT",
+    "name": "CBT Payroll",
+    "full": "The payroll figure the luxury tax is charged on",
+    "def": "The number the competitive balance tax uses. It counts the average annual value of contracts across the 40-man roster, earned bonuses, a per-club charge for player benefits and a share of the pre-arbitration bonus pool. It is not the cash a club pays out in a season. How it is calculated: add every 40-man contract at its average annual value, with deferred money discounted to present value, then add earned bonuses, the benefits charge and the bonus-pool share.",
+    "example": "A backloaded contract can make CBT payroll lower than the cash a club actually pays that year."
+  },
+  "international-bonus-pool": {
+    "abbr": "",
+    "name": "International Bonus Pool",
+    "full": "The capped money a club can spend on international amateur signings",
+    "def": "Each club gets a set pool of bonus money for signing amateur players from outside the United States, Canada and Puerto Rico during the international signing period. A tax payor that signs a player who rejected a qualifying offer loses $1 million from that pool. How it is calculated: the pool is assigned by the CBA for each signing period, then reduced by any forfeiture penalty.",
+    "example": "Signing a qualifying-offer free agent cost tax payors $1 million of international bonus pool money."
+  },
+  "worlds-fair": {
+    "abbr": "",
+    "name": "World's Fair",
+    "full": "A large international exhibition of pavilions, technology and national pride",
+    "def": "A large international exhibition where countries and companies build pavilions to show off technology, culture and national pride. The 1964-65 fair in Flushing Meadows drew 51.6 million admissions and left the Unisphere behind.",
+    "example": "Shea Stadium opened five days before the 1964 World's Fair across Roosevelt Avenue."
+  },
+  "abs-challenge": {
+    "abbr": "ABS",
+    "name": "ABS Challenge",
+    "full": "The automated ball-strike challenge system checked by Hawk-Eye cameras",
+    "def": "The automated ball-strike challenge system. A batter, pitcher or catcher taps his helmet to ask Hawk-Eye cameras to check a call. Teams get two challenges and keep one when the call is overturned. It is calculated from camera tracking of the pitch against a strike zone set from the batter's height.",
+    "example": "Syracuse hitters spent 2026 tapping their helmets for ABS challenges."
+  },
+  "taxi-squad": {
+    "abbr": "",
+    "name": "Taxi squad",
+    "full": "Emergency-depth players waiting near the big-league club, off the active roster",
+    "def": "Extra players who travel or wait near the big-league club as emergency depth without being on the active roster. They cannot play until the club makes a roster move to add them.",
+    "example": "A taxi-squad catcher can be activated the same day if the starter gets hurt."
   }
 }
