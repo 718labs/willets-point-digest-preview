@@ -1063,5 +1063,33 @@
     "full": "Emergency-depth players waiting near the big-league club, off the active roster",
     "def": "Extra players who travel or wait near the big-league club as emergency depth without being on the active roster. They cannot play until the club makes a roster move to add them.",
     "example": "A taxi-squad catcher can be activated the same day if the starter gets hurt."
+  },
+  "setup-reliever": {
+    "abbr": "",
+    "name": "Setup Reliever",
+    "full": "The reliever who pitches the inning before the closer",
+    "def": "The reliever who pitches the inning before the closer, usually the eighth, holding a lead so the closer can finish.",
+    "example": "The Mets still need a right-handed setup reliever to bridge to Devin Williams."
+  },
+  "alternate-jersey": {
+    "abbr": "",
+    "name": "Alternate Jersey",
+    "full": "A uniform worn on set days instead of the standard home or road look",
+    "def": "A uniform a team wears on set days instead of its standard home or road look, like the Mets' black jersey on Friday nights at home.",
+    "example": "The black alternate jersey returned on July 30, 2021, and settled into Friday nights."
+  },
+  "city-connect": {
+    "abbr": "",
+    "name": "City Connect",
+    "full": "Nike's alternate uniform series tying a team's look to its city",
+    "def": "Nike's alternate uniform series tying a team's look to its city. The Mets' version, from April 2024, is concrete gray with NYC across the chest and purple 7-line accents.",
+    "example": "The Mets wear their City Connect uniform for Saturday home games while black keeps Fridays."
+  },
+  "opening-day": {
+    "abbr": "",
+    "name": "Opening Day",
+    "full": "The first game of the regular season",
+    "def": "The first game of the regular season. Home openers introduce both full rosters along the foul lines, the only regular-season game that does.",
+    "example": "The Mets are 42-23 on Opening Day, the best winning percentage in baseball."
   }
 }
