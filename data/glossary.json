@@ -1140,5 +1140,19 @@
     "full": "What a future payment is worth in today's dollars",
     "def": "What a future payment is worth in today's dollars. Calculated by discounting each future payment back at a chosen rate: a payment due in n years is divided by (1 + rate) raised to the n power, and the discounted payments are added together.",
     "example": "At a positive discount rate, the present value of Benge and Ewing's deferred money is below its $10 million nominal total."
+  },
+  "ground-ball-rate": {
+    "abbr": "GB%",
+    "name": "Ground-Ball Rate",
+    "full": "The share of balls in play hit on the ground",
+    "def": "The share of balls in play hit on the ground. Calculated by dividing ground balls by all balls in play, then multiplying by 100 to get a percentage. Nolan McLean's career rate through 2026 was 45.5 percent.",
+    "example": "A 45.5 percent ground-ball rate means nearly half the balls put in play against McLean were hit on the ground."
+  },
+  "walk-rate": {
+    "abbr": "BB%",
+    "name": "Walk Rate",
+    "full": "The share of batters a pitcher walks",
+    "def": "The share of batters a pitcher walks. Calculated by dividing walks by total batters faced, then multiplying by 100 to get a percentage. Jonathan Santucci's 2026 rate was reported at 13.7 percent.",
+    "example": "A 13.7 percent walk rate means Santucci walked about one of every seven batters he faced in 2026."
   }
 }
