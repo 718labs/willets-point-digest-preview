@@ -1,0 +1,78 @@
+<!--
+{
+  "id": "post-101",
+  "title": "DRS counts runs. OAA counts outs. They argue about A.J. Ewing.",
+  "slug": "drs-counts-runs-oaa-counts-outs-they-argue-about-aj-ewing",
+  "date": "2026-12-30",
+  "displayDate": "December 30, 2026",
+  "time": "11:10 AM ET",
+  "category": "analysis",
+  "beat": "Analysis",
+  "excerpt": "A.J. Ewing saved 10 runs by one measure and added six outs by another in his rookie season. Both numbers praise his glove. They are not measuring the same thing, and the gap between them is where defensive stats get interesting.",
+  "sources": [
+    "MLB Trade Rumors, Nov. 2026 (Ewing eight years, $95 million; .252/.324/.376, 97 wRC+, 11 homers, 25 steals in 492 plate appearances; +10 DRS and +6 OAA overall, +5 DRS and +3 OAA in 841 2/3 center-field innings)",
+    "MLBAnalytic, DRS vs. OAA explainer (OAA as range metric built on catch probability, DRS as broader charting-based system from Sports Info Solutions, run conversion for OAA)",
+    "Brewer Fanatic defensive metrics explainer (DRS components from John Dewan and Bill James, 2009; OAA credit of 1 minus catch probability)",
+    "4Baseball defensive metrics explainer (OAA inputs for outfielders and infielders, DRS charting)",
+    "Diamond Centric (Fielding Run Value components)"
+  ],
+  "sourcesText": "MLB Trade Rumors, Nov. 2026 (Ewing eight years, $95 million; .252/.324/.376, 97 wRC+, 11 homers, 25 steals in 492 plate appearances; +10 DRS and +6 OAA overall, +5 DRS and +3 OAA in 841 2/3 center-field innings); MLBAnalytic, DRS vs. OAA explainer (OAA as range metric built on catch probability, DRS as broader charting-based system from Sports Info Solutions, run conversion for OAA); Brewer Fanatic defensive metrics explainer (DRS components from John Dewan and Bill James, 2009; OAA credit of 1 minus catch probability); 4Baseball defensive metrics explainer (OAA inputs for outfielders and infielders, DRS charting); Diamond Centric (Fielding Run Value components)",
+  "factCheck": "Ewing's defensive totals differ by source and by position split. MLB Trade Rumors gives +10 DRS and +6 OAA across the outfield and +5 DRS and +3 OAA in center field alone; this post uses those figures and says which is which. One fan-site summary put his DRS at +19, which could not be verified against MLB Trade Rumors, so it is not used. DRS has no public formula; its construction is described instead of a calculation.",
+  "order": 0
+}
+-->
+<p>A.J. Ewing's rookie season came with two defensive grades. By <button type="button" class="term" data-term="drs">defensive runs saved</button>, he was worth 10 runs more than an average outfielder.</p>
+<p>By <button type="button" class="term" data-term="oaa">outs above average</button>, he added six outs more than an average outfielder. Both numbers say his glove carried real value.</p>
+<p>They do not say the same thing, and they are not supposed to. One counts runs. The other counts outs. The difference explains most arguments about defensive statistics.</p>
+<h2>What Ewing actually did</h2>
+<p>Ewing hit .252/.324/.376 as a rookie with 11 home runs, 25 stolen bases and a 97 <button type="button" class="term" data-term="wrc-plus">wRC+</button> in 492 plate appearances over 120 games.</p>
+<p>That bat is close to league average. The Mets still gave him eight years and $95 million in November, because the rest of the game is not average at all.</p>
+<p>Across the outfield he posted +10 DRS and +6 OAA. In center field alone, over 841 2/3 innings, he posted +5 DRS and +3 OAA.</p>
+<p>So half his DRS came in the corners, in far fewer innings. That split is the first clue that the two systems are grading different work.</p>
+<h2>OAA asks one question</h2>
+<p>Outs above average is a <button type="button" class="term" data-term="statcast">Statcast</button> metric, built from the tracking cameras in every major-league park. Its engine is <button type="button" class="term" data-term="catch-probability">catch probability</button>.</p>
+<p>For every ball hit toward an outfielder, Statcast knows where he started, how far he had to go, which direction he had to travel, and how much time he had.</p>
+<p>From those inputs it estimates how often an average fielder makes that play. A ball caught two times in ten is a hard play. A ball caught nineteen times in twenty is a routine one.</p>
+<p>Credit follows the estimate. Make the hard play and the fielder earns the share he was not expected to make, eight-tenths of an out in that example.</p>
+<p>Miss the routine play and he loses nearly a full out. Add every chance across a season and the total is his OAA.</p>
+<p>The infield version adds more inputs. It weighs the distance to the intercept point, the throw to the base, and the runner's speed on force plays.</p>
+<p>OAA is a range metric at heart. It grades getting to the ball and converting the chance. Throwing, and what runners do after the catch, sit outside the core number.</p>
+<h2>DRS asks a wider one</h2>
+<p>Defensive runs saved comes from Sports Info Solutions, whose analysts chart every play on video. John Dewan and Bill James introduced the framework in 2009, using charted data going back to 2003.</p>
+<p>DRS has no public formula to print. It is built instead from components, each one graded against how often similar plays become outs.</p>
+<p>The largest piece is range, from charted hit locations and zone estimates of where an average fielder would have reached. Around it sit the other skills.</p>
+<p>An outfielder's throwing arm counts. So does his work turning double plays, his good plays and misplays, and adjustments for where he was positioned before the pitch.</p>
+<p>Each component is converted into runs through run-expectancy values, then compared with the league average at the position. The final figure is runs saved or cost.</p>
+<p>That breadth is why Ewing's DRS runs ahead of his OAA. DRS can reward the throw that holds a runner at second and the clean play in a corner. OAA mostly watches whether he reached the ball.</p>
+<h2>Where the two systems disagree</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Question</th><th>DRS</th><th>OAA</th></tr></thead>
+<tbody>
+<tr><td>Unit</td><td>Runs saved</td><td>Outs added</td></tr>
+<tr><td>Built from</td><td>Video charting by Sports Info Solutions</td><td>Statcast tracking data</td></tr>
+<tr><td>Range</td><td>One component among several</td><td>The core of the metric</td></tr>
+<tr><td>Throwing arm</td><td>Counted, especially for outfielders</td><td>Outside the core number</td></tr>
+<tr><td>Double plays and misplays</td><td>Counted</td><td>Largely outside it</td></tr>
+<tr><td>Positioning</td><td>Adjusted for</td><td>Measured from where the fielder stood</td></tr>
+<tr><td>Ewing, 2026 outfield</td><td>+10</td><td>+6</td></tr>
+</tbody>
+</table></div>
+<p>The positioning row matters more than it looks. OAA grades a fielder from where he actually stood, so smart pre-pitch alignment flows into his credit.</p>
+<p>DRS tries to separate the fielder from the alignment. A center fielder shaded perfectly by the coaching staff gets less of the credit, and the staff's work shows up elsewhere.</p>
+<p>Neither choice is wrong. They answer different questions about who deserves the out.</p>
+<p>Statcast also translates OAA into runs as fielding run value, folding in throwing, framing, blocking and double plays for the positions where they apply.</p>
+<p>That translation exists because an out is not worth the same everywhere. Robbing a double in the gap prevents more damage than converting a routine grounder.</p>
+<h2>How much to trust either number</h2>
+<p>Defense is the noisiest part of a player's record. A center fielder might see a few hundred chances in a season, and a handful of hard plays can swing his grade.</p>
+<p>One season of DRS or OAA is a weak guide on its own. Two or three seasons pointing the same way is a skill.</p>
+<p>Ewing has one season, and both systems like it. Agreement between a charting system and a tracking system is worth more than either number alone.</p>
+<p>His case also shows why the old measures failed. <button type="button" class="term" data-term="fielding-percentage">Fielding percentage</button> counts errors against chances, so a slow outfielder who never reaches a ball looks clean.</p>
+<p>Robin Ventura made nine errors in 1999 and won a Gold Glove, and that told fans something real. It could not tell them how many balls he reached that another third baseman would have watched roll past.</p>
+<p>DRS and OAA exist to answer that question. They answer it with different tools, different units and different ideas about credit.</p>
+<p>When they agree, as they do on Ewing, believe the glove. When they split, the split itself is information about what kind of defender a player is.</p>
+<p>Ewing enters 2027 as the Mets' center fielder, between Juan Soto in left and Carson Benge in right. The range he showed as a rookie is part of why that alignment can work.</p>
+<h2>Sources</h2>
+<p>MLB Trade Rumors, November 2026, for Ewing's extension, his full rookie batting line, and his DRS and OAA totals overall and in center field.</p>
+<p>MLBAnalytic's DRS versus OAA explainer for how each system is built and how OAA converts to runs.</p>
+<p>Brewer Fanatic's defensive metrics explainer for the DRS components and the catch-probability credit. 4Baseball and Diamond Centric for OAA inputs and fielding run value.</p>
+<p>Fact-check note: Ewing's totals vary by source and position split. This post uses MLB Trade Rumors' figures and labels the center-field split separately. A fan-site summary putting his DRS at +19 could not be verified, so it is left out. DRS has no public formula, so its construction is described rather than calculated.</p>

@@ -1091,5 +1091,54 @@
     "full": "The first game of the regular season",
     "def": "The first game of the regular season. Home openers introduce both full rosters along the foul lines, the only regular-season game that does.",
     "example": "The Mets are 42-23 on Opening Day, the best winning percentage in baseball."
+  },
+  "minor-league-contract": {
+    "abbr": "",
+    "name": "Minor-League Contract",
+    "full": "A farm-system deal without a 40-man roster spot",
+    "def": "A deal that puts a player in a club's farm system without a 40-man roster spot. It can be signed during a lockout, and the player can use club facilities while major leaguers cannot.",
+    "example": "McKinley Moore signed a minor-league contract with the Mets during the lockout."
+  },
+  "grand-slam-single": {
+    "abbr": "",
+    "name": "Grand-Slam Single",
+    "full": "Robin Ventura's famous 1999 hit",
+    "def": "Robin Ventura's hit on October 17, 1999. The ball cleared the fence with the bases loaded, but teammates mobbed him before he reached second, so it was scored a single and the Mets won 4-3.",
+    "example": "Ventura's grand-slam single ended Game 5 of the 1999 NLCS."
+  },
+  "fielding-run-value": {
+    "abbr": "FRV",
+    "name": "Fielding Run Value",
+    "full": "Statcast's run-based defensive total",
+    "def": "Statcast's run-based defensive total. It turns outs above average into runs and folds in throwing, framing, blocking and double plays. Calculated by converting each component to runs and summing against the positional average.",
+    "example": "Fielding run value puts range, throwing and other defensive work on one runs scale."
+  },
+  "ratification-bonus": {
+    "abbr": "",
+    "name": "Ratification Bonus",
+    "full": "A payment for approving a labor deal by a set date",
+    "def": "A payment offered to players if a new labor deal is approved by a set date. MLB has offered $285,000 to each player with a full year of 2026 service time if a CBA is reached by Feb. 1, 2027.",
+    "example": "The ratification bonus is tied to a new CBA by February 1, 2027."
+  },
+  "declaratory-judgment": {
+    "abbr": "",
+    "name": "Declaratory Judgment",
+    "full": "A court ruling declaring legal rights",
+    "def": "A court ruling that declares the parties' legal rights without awarding money. MLB is asking a federal court to declare that the lockout is legal and cannot be stopped by court order.",
+    "example": "MLB is seeking a declaratory judgment on the legality of the lockout."
+  },
+  "spinal-stenosis": {
+    "abbr": "",
+    "name": "Spinal Stenosis",
+    "full": "A narrowing of the spinal canal",
+    "def": "A narrowing of the spinal canal that inflames the spinal nerves. David Wright was diagnosed with lumbar spinal stenosis in May 2015, and it effectively ended his career.",
+    "example": "Spinal stenosis limited David Wright to a final start on September 29, 2018."
+  },
+  "present-value": {
+    "abbr": "PV",
+    "name": "Present Value",
+    "full": "What a future payment is worth in today's dollars",
+    "def": "What a future payment is worth in today's dollars. Calculated by discounting each future payment back at a chosen rate: a payment due in n years is divided by (1 + rate) raised to the n power, and the discounted payments are added together.",
+    "example": "At a positive discount rate, the present value of Benge and Ewing's deferred money is below its $10 million nominal total."
   }
 }
