@@ -1154,5 +1154,12 @@
     "full": "The share of batters a pitcher walks",
     "def": "The share of batters a pitcher walks. Calculated by dividing walks by total batters faced, then multiplying by 100 to get a percentage. Jonathan Santucci's 2026 rate was reported at 13.7 percent.",
     "example": "A 13.7 percent walk rate means Santucci walked about one of every seven batters he faced in 2026."
+  },
+  "walk-up-music": {
+    "abbr": "",
+    "name": "Walk-Up Music",
+    "full": "The song a player chooses for his walk to the plate",
+    "def": "The song a player chooses to play as he walks to the plate, or as a reliever jogs in from the bullpen. It is picked by the player, played over the ballpark speakers for a few seconds, and often becomes part of how fans know him.",
+    "example": "Edwin Díaz’s entrance music at Citi Field was “Narco,” and Timmy Trumpet played it live there on August 31, 2022."
   }
 }
